@@ -1,0 +1,1844 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loveit shop ♡</title>
+  
+
+<style>
+  
+@font-face {
+  font-family: 'OngleipRyuryu';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2405-2@1.0/Ownglyph_ryurue-Rg.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --pink:#e9a9b9;
+  --deep:#789bb5;
+  --cream:#f8f6f0;
+  --brown:#536574;
+  --light:#eaf1f5;
+  --blue:#dceaf3;
+  --blue-point:#91b5cf;
+  --beige:#e9e0d2;
+  --butter:#f2e8c9;
+}
+
+* {
+  box-sizing:border-box;
+  font-family:'OngleipRyuryu', sans-serif !important;
+}
+
+html {
+  scroll-behavior:smooth;
+  -webkit-text-size-adjust:100%;
+  width:100%;
+  max-width:100%;
+  overflow-x:hidden;
+}
+
+body {
+  margin:0;
+  width:100%;
+  max-width:100%;
+  overflow-x:hidden;
+  background:var(--cream);
+  color:var(--brown);
+  font-family:'Noto Sans KR',sans-serif;
+  font-size:24px;
+  line-height:1.6;
+}
+
+img {
+  max-width:100%;
+}
+
+button,
+input {
+  font:inherit;
+  min-height:44px;
+  font-family:'Nunito', 'Jua', sans-serif;
+}
+
+button {
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+
+header {
+  background:rgba(255,253,249,.96);
+  border-bottom:1px solid #e8e5dc;
+  position:sticky;
+  top:0;
+  z-index:10;
+  backdrop-filter:blur(12px);
+}
+
+.top {
+  max-width:1100px;
+  margin:auto;
+  padding:17px 22px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+
+.logo {
+  font:48px Jua;
+  color:var(--deep);
+  text-decoration:none;
+  letter-spacing:-.5px;
+  white-space:nowrap;
+}
+
+.logo span {
+  font-size:27px;
+}
+
+nav {
+  display:flex;
+  gap:20px;
+  align-items:center;
+}
+
+nav button {
+  border:0;
+  background:none;
+  color:var(--brown);
+  font-size:21px;
+  padding:8px 2px;
+}
+
+nav button:hover {
+  color:var(--blue-point);
+}
+
+.actions {
+  display:flex;
+  align-items:center;
+  gap:5px;
+}
+
+.actions button {
+  border:1px solid #dce7ed;
+  background:#fff;
+  border-radius:22px;
+  padding:8px 13px;
+  color:var(--deep);
+  margin-left:0;
+  font-size:24px;
+  transition:.2s;
+}
+
+.actions button:hover {
+  background:var(--blue);
+}
+
+.pill {
+  display:inline-block;
+  background:#fffdf8;
+  color:#789bb5;
+  padding:8px 17px;
+  border-radius:20px;
+  font-family:'Jua', sans-serif;
+  font-size:22.5px;
+  margin-bottom:14px;
+  border:1px solid #e5e9e6;
+}
+
+.main {
+  max-width:1100px;
+  margin:35px auto;
+  padding:0 22px;
+}
+
+.section-title {
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  margin-bottom:20px;
+  gap:12px;
+}
+
+h2 {
+  font:45px Jua;
+  margin:0;
+  color:#718da3;
+}
+
+.sub {
+  font-size:18px;
+  color:#9b9e98;
+  margin-top:7px;
+}
+
+.search {
+  display:flex;
+  gap:8px;
+  margin-bottom:20px;
+}
+
+.search input {
+  flex:1;
+  min-width:0;
+  border:1px solid #e3e5df;
+  border-radius:24px;
+  padding:12px 17px;
+  background:#fffefa;
+  outline:none;
+  color:var(--brown);
+  font-size:19.5px;
+}
+
+.search input:focus {
+  border-color:var(--blue-point);
+  box-shadow:0 0 0 3px rgba(145,181,207,.13);
+}
+
+.search button {
+  border:0;
+  background:var(--blue-point);
+  color:white;
+  border-radius:24px;
+  padding:0 20px;
+  font-size:19.5px;
+  transition:.2s;
+}
+
+.search button:hover {
+  background:#789bb5;
+}
+
+.categories {
+  display:flex;
+  gap:9px;
+  flex-wrap:wrap;
+  margin-bottom:25px;
+}
+
+
+.view-toggle {
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin:0 0 16px;
+}
+
+.view-toggle button {
+  border:1px solid #dce5e9;
+  background:#fffefa;
+  color:#789bb5;
+  padding:9px 16px;
+  border-radius:22px;
+  font-size:17px;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.view-toggle button.active {
+  background:#789bb5;
+  color:white;
+  border-color:#789bb5;
+}
+
+.categories button {
+  border:1px solid #e2e5df;
+  background:#fffefa;
+  color:#78858b;
+  padding:9px 16px;
+  border-radius:22px;
+  font-size:19.5px;
+  transition:.2s;
+}
+
+.categories button.active {
+  background:var(--blue);
+  color:#627f95;
+  border-color:#c9dce9;
+}
+
+  
+/* 가나다 이름 목록 */
+.grid.name-list-mode {
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.name-list-item {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  width:100%;
+  min-width:0;
+  padding:12px 14px;
+  border:1px solid #e8e5dc;
+  border-radius:14px;
+  background:#fffefa;
+}
+
+.name-list-info {
+  flex:1;
+  min-width:0;
+}
+
+.name-list-title {
+  font-size:19px;
+  font-weight:600;
+  overflow-wrap:anywhere;
+  color:#536574;
+}
+
+.name-list-set {
+  font-size:14px;
+  color:#789bb5;
+  margin-top:3px;
+}
+
+.name-list-status {
+  font-size:13px;
+  color:#9a9d98;
+  margin-top:3px;
+}
+
+.name-list-fav {
+  border:0;
+  background:transparent;
+  color:#df829e;
+  font-size:25px;
+  padding:3px 6px;
+  min-height:38px;
+  cursor:pointer;
+}
+
+.name-list-cart {
+  border:0;
+  border-radius:15px;
+  background:#f8e9e4;
+  color:#a96f7e;
+  padding:7px 12px;
+  font-size:15px;
+  min-height:38px;
+  white-space:nowrap;
+  cursor:pointer;
+}
+
+.name-list-setonly {
+  font-size:13px;
+  color:#9a9d98;
+  white-space:nowrap;
+}
+
+@media(max-width:600px) {
+  .name-list-item {
+    gap:8px;
+    padding:10px;
+  }
+
+  .name-list-title {
+    font-size:17px;
+  }
+
+  .name-list-cart {
+    padding:6px 9px;
+    font-size:14px;
+  }
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:20px;
+}
+
+.product {
+  background:#fffefa;
+  border:1px solid #ece9e1;
+  border-radius:19px;
+  overflow:hidden;
+  position:relative;
+  transition:transform .2s,box-shadow .2s;
+  min-width:0;
+  overflow-wrap:anywhere;
+}
+
+.product:hover {
+  transform:translateY(-3px);
+  box-shadow:0 9px 24px rgba(91,117,135,.09);
+}
+
+.photo {
+  aspect-ratio:1 / 1;
+  width:100%;
+  background:#edf2f2;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:62px;
+  overflow:hidden;
+}
+
+.photo img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  max-width:100%;
+}
+
+.info {
+  padding:15px;
+  min-width:0;
+}
+
+.name {
+  font-weight:600;
+  font-size:21px;
+  margin-bottom:8px;
+  color:#536574;
+  line-height:1.5;
+  overflow-wrap:anywhere;
+  word-break:keep-all;
+}
+
+.price {
+  font-weight:700;
+  color:#789bb5;
+  font-size:22.5px;
+  overflow-wrap:anywhere;
+}
+
+.status {
+  font-size:16.5px;
+  color:#9a9d98;
+  margin-top:8px;
+  line-height:1.6;
+  min-width:0;
+  overflow-wrap:anywhere;
+}
+
+.heart {
+  position:absolute;
+  right:10px;
+  top:10px;
+  border:0;
+  border-radius:50%;
+  background:rgba(255,255,255,.94);
+  width:36px;
+  height:36px;
+  font-size:25.5px;
+  box-shadow:0 2px 8px rgba(0,0,0,.05);
+}
+
+.heart.on {
+  color:#df829e;
+}
+
+.product [data-cart] {
+  min-height:42px;
+  max-width:100%;
+}
+
+footer {
+  margin-top:70px;
+  background:#eaf0ef;
+  text-align:center;
+  padding:38px 15px;
+  color:#788b91;
+  font-size:18px;
+  line-height:2;
+  overflow-wrap:anywhere;
+}
+
+.notice {
+  width:calc(100% - 44px);
+  max-width:1100px;
+  margin:35px auto;
+  box-sizing:border-box;
+  background:#fffefa;
+  border:1px solid #e8e8df;
+  border-radius:17px;
+  padding:18px 20px;
+  font-size:19.5px;
+  line-height:2;
+  overflow-wrap:anywhere;
+  white-space:pre-wrap;
+}
+
+.empty {
+  grid-column:1/-1;
+  text-align:center;
+  padding:55px;
+  color:#9b9e98;
+}
+
+/* 세트 상품 영역 */
+.set-group {
+  grid-column:1 / -1;
+  min-width:0;
+  margin-bottom:12px;
+}
+
+.set-heading {
+  background:linear-gradient(120deg,#eaf2f6,#fffaf1);
+  border:1px solid #dce7ed;
+  border-radius:17px;
+  padding:17px 20px;
+  margin-bottom:14px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.set-heading-info {
+  min-width:0;
+}
+
+.set-label {
+  display:inline-block;
+  background:#dceaf3;
+  color:#66869e;
+  padding:4px 11px;
+  border-radius:15px;
+  font-size:17px;
+  margin-bottom:5px;
+}
+
+.set-title {
+  font-size:25px;
+  color:#536574;
+  font-weight:bold;
+  overflow-wrap:anywhere;
+}
+
+.set-price {
+  color:#789bb5;
+  font-size:23px;
+  font-weight:bold;
+  margin-top:3px;
+}
+
+.set-buy-btn {
+  border:0;
+  border-radius:18px;
+  background:#789bb5;
+  color:white;
+  padding:10px 17px;
+  font-size:18px;
+  white-space:nowrap;
+}
+
+.set-products {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:20px;
+}
+
+@media (min-width:601px) and (max-width:1100px) {
+  .set-products {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:16px;
+  }
+}
+
+@media (max-width:760px) {
+  .set-products {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:11px;
+  }
+
+  .set-heading {
+    padding:14px;
+  }
+
+  .set-title {
+    font-size:21px;
+  }
+
+  .set-price {
+    font-size:20px;
+  }
+
+  .set-buy-btn {
+    font-size:16px;
+  }
+}
+
+/* =================================
+   Loveit 배너 - PC / 태블릿 / 모바일 통합
+   ================================= */
+
+.hero {
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+
+  width:calc(100% - 44px);
+  max-width:1100px;
+  box-sizing:border-box;
+
+  margin:8px auto 6px;
+  padding:5px 18px;
+
+  background:linear-gradient(120deg, #e5eff5, #f5f1e8);
+  border:1px solid #e5e9e6;
+  border-radius:18px;
+  overflow:hidden;
+}
+
+.hero > div:first-child {
+  min-width:0;
+}
+
+.hero h1 {
+  font-size:75px;
+  line-height:1.35;
+}
+
+.hero p {
+  font-size:21px;
+}
+
+.hero .pill {
+  display:inline-block;
+  font-size:20px;
+  padding:6px 12px;
+  white-space:nowrap;
+}
+
+.hero .rabbit {
+  font-size:38px;
+  padding:0;
+  flex-shrink:0;
+}
+
+/* =================================
+   태블릿
+   ================================= */
+
+@media (min-width:601px) and (max-width:1100px) {
+  .top {
+    padding-left:22px;
+    padding-right:22px;
+    flex-wrap:wrap;
+  }
+
+  nav {
+    gap:14px;
+  }
+
+  .grid {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:16px;
+  }
+
+  .hero {
+    padding:4px 14px;
+    margin:7px auto 5px;
+  }
+
+  .hero .pill {
+    font-size:19px;
+  }
+
+  .hero .rabbit {
+    font-size:36px;
+  }
+}
+
+/* 태블릿 세로 */
+@media (min-width:601px) and (max-width:760px) {
+  .top {
+    flex-wrap:wrap;
+    padding:13px 18px;
+    gap:10px;
+  }
+
+  nav {
+    order:3;
+    width:100%;
+    justify-content:space-around;
+    border-top:1px solid #e8e5dc;
+    padding-top:7px;
+  }
+
+  .actions {
+    margin-left:auto;
+  }
+
+  .main {
+    padding:0 18px;
+  }
+
+  .grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:14px;
+  }
+
+  .photo {
+    height:auto;
+    aspect-ratio:1 / 1;
+  }
+
+  .hero {
+    margin:7px auto 5px;
+  }
+}
+
+/* =================================
+   모바일
+   ================================= */
+
+@media (max-width:600px) {
+  body {
+    font-size:21px;
+  }
+
+  header {
+    position:sticky;
+    top:0;
+  }
+
+  .top {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto;
+    gap:8px;
+    padding:10px 13px;
+  }
+
+  .logo {
+    font-size:39px;
+    min-width:0;
+  }
+
+  .logo span {
+    font-size:22.5px;
+  }
+
+  .actions {
+    display:flex;
+    justify-content:flex-end;
+    gap:5px;
+  }
+
+  .actions button {
+    font-size:18px;
+    padding:7px 10px;
+    min-height:42px;
+    white-space:nowrap;
+  }
+
+  nav {
+    grid-column:1 / -1;
+    order:initial;
+    display:flex;
+    width:100%;
+    justify-content:space-around;
+    gap:4px;
+    padding-top:6px;
+    border-top:1px solid #e8e5dc;
+  }
+
+  nav button {
+    flex:1;
+    font-size:18px;
+    min-height:42px;
+    white-space:nowrap;
+    padding:5px 2px;
+  }
+
+  .pill {
+    font-size:16.5px;
+    padding:6px 12px;
+    margin-bottom:10px;
+  }
+
+  .main {
+    margin:27px auto;
+    padding:0 13px;
+  }
+
+  .section-title {
+    margin-bottom:15px;
+  }
+
+  h2 {
+    font-size:34.5px;
+  }
+
+  .sub {
+    font-size:16.5px;
+  }
+
+  .search {
+    width:100%;
+    min-width:0;
+    gap:6px;
+    margin-bottom:15px;
+  }
+
+  .search input {
+    width:0;
+    min-width:0;
+    padding:12px 14px;
+    font-size:19.5px;
+  }
+
+  .search button {
+    flex-shrink:0;
+    padding:0 16px;
+    font-size:19.5px;
+    min-height:44px;
+  }
+
+  .categories {
+    width:100%;
+    max-width:100%;
+    gap:7px;
+    margin-bottom:19px;
+    flex-wrap:nowrap;
+    overflow-x:auto;
+    overflow-y:hidden;
+    padding-bottom:6px;
+    scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;
+    touch-action:pan-x;
+    overscroll-behavior-x:contain;
+    scroll-snap-type:x proximity;
+  }
+
+  .categories::-webkit-scrollbar {
+    display:none;
+  }
+
+  .categories button {
+    flex:0 0 auto;
+    scroll-snap-align:start;
+    padding:8px 13px;
+    font-size:18px;
+    min-height:42px;
+  }
+
+  .grid {
+    width:100%;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:11px;
+  }
+
+  .product {
+    width:100%;
+    min-width:0;
+    border-radius:15px;
+  }
+
+  .photo {
+    width:100%;
+    height:auto;
+    aspect-ratio:1 / 1;
+    font-size:48px;
+  }
+
+  .info {
+    padding:11px;
+    min-width:0;
+  }
+
+  .name {
+    font-size:19.5px;
+    margin-bottom:6px;
+  }
+
+  .price {
+    font-size:21px;
+  }
+
+  .status {
+    font-size:15px;
+    margin-top:6px;
+  }
+
+  .heart {
+    width:33px;
+    height:33px;
+    right:7px;
+    top:7px;
+    font-size:24px;
+  }
+
+  .notice {
+    width:calc(100% - 44px);
+    max-width:1100px;
+    box-sizing:border-box;
+    padding:14px;
+    margin:25px auto;
+    font-size:18px;
+  }
+
+  footer {
+    margin-top:45px;
+    padding:30px 15px;
+    font-size:16.5px;
+  }
+
+  button,
+  input {
+    touch-action:manipulation;
+  }
+
+  /* 모바일 배너 */
+  .hero {
+    width:calc(100% - 30px);
+    margin:5px auto 4px;
+    padding:12px 8px 0;
+    gap:5px;
+    border-radius:15px;
+  }
+
+  .hero h1 {
+    font-size:45px;
+  }
+
+  .hero p {
+    font-size:18px;
+  }
+
+  .hero .pill {
+    font-size:17px;
+    padding:5px 8px;
+  }
+
+  .hero .rabbit {
+    font-size:32px;
+  }
+}
+
+/* =================================
+   아주 작은 휴대폰
+   ================================= */
+
+@media (max-width:360px) {
+  .top {
+    padding-left:10px;
+    padding-right:10px;
+  }
+
+  .logo {
+    font-size:34.5px;
+  }
+
+  .actions button {
+    padding:6px 8px;
+    font-size:11px;
+  }
+
+  .hero h1 {
+    font-size:40.5px;
+  }
+
+  .hero .rabbit {
+    display:none;
+  }
+
+  .main {
+    padding-left:11px;
+    padding-right:11px;
+  }
+
+  .grid {
+    gap:8px;
+  }
+
+  .name {
+    font-size:18px;
+  }
+
+  .info {
+    padding:9px;
+  }
+}
+
+/* 키보드 포커스 표시 */
+button:focus-visible,
+input:focus-visible {
+  outline:3px solid #91b5cf;
+  outline-offset:2px;
+}
+
+/* 움직임 최소화 설정 */
+@media (prefers-reduced-motion:reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior:auto !important;
+    animation-duration:.01ms !important;
+    transition-duration:.01ms !important;
+  }
+}
+
+/* 배너 공통 */
+.hero {
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+
+  width:calc(100% - 44px);
+  max-width:1100px;
+  box-sizing:border-box;
+
+  margin:8px auto 6px;
+  padding:5px 18px 5px;
+
+  background:linear-gradient(120deg, #e5eff5, #f5f1e8);
+  border:1px solid #e5e9e6;
+  border-radius:18px;
+  overflow:hidden;
+}
+
+/* 배너 글씨 */
+.hero .pill {
+  display:inline-block;
+  font-size:20px;
+  padding:6px 12px;
+  margin-bottom:0;
+  white-space:nowrap;
+}
+
+/* 배너 하트 */
+.hero .rabbit {
+  font-size:38px;
+  padding:0;
+  flex-shrink:0;
+}
+
+/* 태블릿 */
+@media (min-width:601px) and (max-width:1100px) {
+  .hero {
+    padding:5px 14px 5px;
+  }
+
+  .hero .pill {
+    font-size:19px;
+  }
+
+  .hero .rabbit {
+    font-size:36px;
+  }
+}
+
+/* 모바일 */
+@media (max-width:600px) {
+  .hero {
+    width:calc(100% - 30px);
+    padding:8px 8px 0;
+    margin:5px auto 4px;
+    gap:5px;
+    border-radius:15px;
+  }
+
+  .hero .pill {
+    font-size:17px;
+    padding:5px 8px;
+  }
+
+  .hero .rabbit {
+    font-size:32px;
+  }
+}
+
+
+
+/* 개별 상품 영역 - 전체 기기 반응형 통합 */
+
+.individual-products {
+  display:grid !important;
+  width:100%;
+  min-width:0;
+  grid-column:1 / -1;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:20px;
+  box-sizing:border-box;
+}
+
+/* 태블릿 */
+@media (min-width:601px) and (max-width:1100px) {
+  .individual-products {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:16px;
+  }
+}
+
+/* 모바일 */
+@media (max-width:600px) {
+  .individual-products {
+    grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+    gap:clamp(6px,2vw,11px);
+  }
+
+  .individual-products .product {
+    width:100%;
+    min-width:0;
+  }
+
+  .individual-products .photo {
+    width:100%;
+    aspect-ratio:1 / 1;
+  }
+
+  .individual-products .info {
+    padding:clamp(6px,2vw,10px);
+    min-width:0;
+  }
+
+  .individual-products .name {
+    font-size:clamp(14px,4vw,17px);
+    line-height:1.4;
+    display:-webkit-box;
+    -webkit-box-orient:vertical;
+    -webkit-line-clamp:2;
+    overflow:hidden;
+    overflow-wrap:anywhere;
+  }
+
+  .individual-products .price {
+    font-size:clamp(15px,4.3vw,18px);
+  }
+}
+
+
+/* 세트 제목과 가격 한 줄 정렬 */
+.set-heading-info {
+  width:100%;
+  min-width:0;
+}
+
+.set-heading-top {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  width:100%;
+  min-width:0;
+}
+
+.set-heading-top .set-title {
+  flex:1;
+  min-width:0;
+  overflow-wrap:anywhere;
+}
+
+.set-heading-top .set-price {
+  flex-shrink:0;
+  white-space:nowrap;
+  margin-top:0;
+  text-align:right;
+}
+
+.set-heading-info > .status {
+  margin-top:5px;
+}
+
+/* 모바일 */
+@media (max-width:600px) {
+  .set-heading-top {
+    gap:8px;
+  }
+
+  .set-heading-top .set-title {
+    font-size:19px;
+  }
+
+  .set-heading-top .set-price {
+    font-size:17px;
+  }
+}
+
+</style>
+
+
+</head>
+<body>
+
+<header>
+ <div class="top">
+  <a class="logo" href="#" onclick="showAll();return false;">Loveit <span>♡</span></a>
+  <div class="actions">
+   <button onclick="showFavorites()">🤍 <span id="favCount">0</span></button>
+
+   
+
+   <button onclick="showCart()">🛍 <span id="cartCount">0</span></button>
+</div>
+  <nav>
+   <button onclick="document.getElementById('notice').scrollIntoView()">NOTICE</button>
+   <button onclick="document.getElementById('products').scrollIntoView()">SHOP</button>
+  </nav>
+ </div>
+</header>
+<section class="hero">
+ <div>
+  <span class="pill">WELCOME TO LOVEIT SHOP ! 🫶🏻</span>
+ </div>
+ <div class="rabbit">🤍</div>
+</section>
+
+
+<div class="notice" id="notice" style="display:none;"></div>
+
+  
+<main class="main" id="products">
+ <div class="section-title">
+  <div>
+   <h2>items ♡</h2>
+   <div class="sub">러빗 상점의 상품들을 구경해 보세요.</div>
+  </div>
+ </div>
+
+ <div class="search">
+  <input id="searchInput" placeholder="찾으시는 상품을 검색해 보세요 ♡">
+  <button onclick="render()">검색</button>
+ </div>
+
+
+<div class="view-toggle">
+  <button id="photoViewButton" class="active"
+    type="button" onclick="setViewMode('photo')">
+    🖼️ 사진 보기
+  </button>
+
+  <button id="nameViewButton"
+    type="button" onclick="setViewMode('name')">
+    이름 목록
+  </button>
+</div>
+
+<div class="categories" id="categories">
+  <button class="active" onclick="setCategory('전체',this)">전체</button>
+  <button onclick="setCategory('모자',this)">모자</button>
+  <button onclick="setCategory('페이스웨어',this)">페이스웨어</button>
+  <button onclick="setCategory('머리카락',this)">머리카락</button>
+  <button onclick="setCategory('눈',this)">눈</button>
+  <button onclick="setCategory('입',this)">입</button>
+  <button onclick="setCategory('날개',this)">날개</button>
+  <button onclick="setCategory('스카프',this)">스카프</button>
+  <button onclick="setCategory('코스튬',this)">코스튬</button>
+  <button onclick="setCategory('핸드헬드',this)">핸드헬드</button>
+  <button onclick="setCategory('비지',this)">비지</button>
+  <button onclick="setCategory('망토',this)">망토</button>
+  <button onclick="setCategory('데코',this)">데코</button>
+  <button onclick="setCategory('꼬리',this)">꼬리</button>
+  <button onclick="setCategory('기타',this)">기타</button>
+  <button onclick="setCategory('미판매',this)">미판매</button>
+</div>
+
+ <div class="grid" id="productGrid"></div>
+
+</main>
+
+<footer>
+ <div style="font:27px Jua;color:#b97889"> Loveit shop ♡</div>
+© Loveit shop 🐰. All rights reserved.
+</footer>
+
+
+<script type="module">
+let products=[], productSets=[], category='전체', favoritesOnly=false, viewMode='photo';
+function readList(key){try {const v=JSON.parse(localStorage.getItem(key)||'[]');return Array.isArray(v)?[...new Set(v.map(String))]:[];}catch{return [];}}
+let favorites=readList('loveitStaticFav'), cart=readList('loveitStaticCart'), setCart=readList('loveitStaticSetCart');
+function save(){try{localStorage.setItem('loveitStaticFav',JSON.stringify(favorites));localStorage.setItem('loveitStaticCart',JSON.stringify(cart));localStorage.setItem('loveitStaticSetCart',JSON.stringify(setCart));}catch(e){console.warn(e);}}
+function setViewMode(mode) {
+  viewMode = mode;
+
+  document.getElementById('photoViewButton')
+    .classList.toggle('active', mode === 'photo');
+
+  document.getElementById('nameViewButton')
+    .classList.toggle('active', mode === 'name');
+
+  render();
+}
+
+window.setViewMode = setViewMode;
+
+// 가격 표시: DB에는 원 단위로 저장하고, 화면에는 1만원 단위로 표시
+function formatLoveitPrice(value) {
+  if(value===null || value===undefined || value==='') return '문의';
+  const amount = Number(value);
+  if (!Number.isFinite(amount)) return '0';
+  return String(Number((amount / 10000).toFixed(4)));
+}
+
+
+// HTML 안전 처리
+function escapeHTML(value = '') {
+  return String(value).replace(/[&<>"']/g, c => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  }[c]));
+}
+
+
+function renderProductCard(p) {
+  const set = productSets.find(s => String(s.id) === String(p.set_id));
+  const isSetOnly = set && set.sale_mode === 'set_only';
+
+  return `
+    <article class="product">
+
+      
+
+      <button class="heart ${
+        favorites.includes(String(p.id)) ? 'on' : ''
+      }" data-fav="${escapeHTML(p.id)}">
+        ${favorites.includes(String(p.id)) ? '♥' : '♡'}
+      </button>
+
+
+<div class="photo">
+  ${p.image_url
+    ? `<img
+        src="${escapeHTML(p.image_url)}"
+        alt="${escapeHTML(p.name)}"
+        loading="lazy"
+        decoding="async"
+        style="width:100%;height:100%;object-fit:cover">`
+    : '🐰'}
+</div>
+
+
+      <div class="info">
+        <div class="name">${escapeHTML(p.name)}</div>
+
+        ${p.price !== null && p.price !== ''
+          ? `<div class="price">${formatLoveitPrice(p.price)}</div>`
+          : ''}
+
+        <div class="status">
+          ${escapeHTML(p.status || '판매중')}
+        </div>
+
+        ${p.description
+          ? `<div class="status">${escapeHTML(p.description)}</div>`
+          : ''}
+
+        ${p.status === '판매중' && !isSetOnly
+          ? `<button data-cart="${escapeHTML(p.id)}"
+              style="margin-top:12px;border:0;border-radius:18px;
+              background:#f8e9e4;color:#a96f7e;
+              padding:8px 12px;font-size:12px">
+              장바구니 담기
+            </button>`
+          : isSetOnly && p.status === '판매중'
+            ? '<div class="status">세트 전용 상품</div>'
+            : ''}
+      </div>
+    </article>
+  `;
+}
+
+
+
+// 상품 목록 표시
+function render() {
+  const q = document
+    .getElementById('searchInput')
+    .value.trim().toLowerCase();
+
+  // 카테고리, 검색어, 찜 목록 조건 적용
+  const list = products.filter(p => {
+    const categoryMatch =
+      category === '전체' ||
+      (category === '미판매'
+        ? p.status === '미판매'
+        : p.category === category);
+
+    const searchMatch =
+      !q || String(p.name).toLowerCase().includes(q);
+
+    const favoriteMatch =
+      !favoritesOnly || favorites.includes(String(p.id));
+
+    return categoryMatch && searchMatch && favoriteMatch;
+  });
+
+  const grid = document.getElementById('productGrid');
+
+  if (!list.length) {
+    grid.innerHTML =
+      '<div class="empty">아직 상품이 없어요 ♡</div>';
+
+    updateCounts();
+    return;
+  }
+
+  
+  // 가나다 이름 목록 보기
+  if (viewMode === 'name') {
+    grid.classList.add('name-list-mode');
+
+    const sortedProducts = [...list].sort((a, b) =>
+      String(a.name || '').localeCompare(
+        String(b.name || ''),
+        'ko'
+      )
+    );
+
+    grid.innerHTML = sortedProducts.map(p => {
+      const set = productSets.find(
+        s => String(s.id) === String(p.set_id)
+      );
+
+      const isSetOnly = set && set.sale_mode === 'set_only';
+      const isFavorite = favorites.includes(String(p.id));
+
+      return `
+        <div class="name-list-item">
+          <div class="name-list-info">
+            <div class="name-list-title">
+              ${escapeHTML(p.name)}
+            </div>
+
+            ${set ? `
+              <div class="name-list-set">
+                🎀 ${escapeHTML(set.name)}
+              </div>
+            ` : ''}
+
+            <div class="name-list-status">
+              ${escapeHTML(p.status || '판매중')}
+            </div>
+          </div>
+
+          <button class="name-list-fav"
+            data-fav="${escapeHTML(p.id)}">
+            ${isFavorite ? '♥' : '♡'}
+          </button>
+
+          ${p.status === '판매중' && !isSetOnly ? `
+            <button class="name-list-cart"
+              data-cart="${escapeHTML(p.id)}">
+              담기
+            </button>
+          ` : isSetOnly && p.status === '판매중' ? `
+            <span class="name-list-setonly">세트 전용</span>
+          ` : ''}
+        </div>
+      `;
+    }).join('');
+
+    // 찜하기 기능
+    grid.querySelectorAll('[data-fav]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        toggleFav(btn.dataset.fav);
+      });
+    });
+
+    // 장바구니 기능
+    grid.querySelectorAll('[data-cart]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        addCart(btn.dataset.cart);
+      });
+    });
+
+    updateCounts();
+    return;
+  }
+
+  grid.classList.remove('name-list-mode');
+
+  // 실제 세트에 연결된 상품인지 확인
+  const validSetIds = new Set(
+    productSets.map(s => String(s.id))
+  );
+
+
+  // 1. 세트 상품만 따로 분류
+  const setBlocks = [];
+
+  productSets.forEach(set => {
+    const setId = String(set.id);
+
+    const setProducts = list.filter(
+      item => String(item.set_id) === setId
+    );
+
+    // 검색 및 카테고리 조건에 맞는 상품이 없으면 생략
+    if (!setProducts.length) return;
+
+    setBlocks.push(`
+      <section class="set-group">
+
+        <div class="set-heading">
+          <div class="set-heading-info">
+
+            <div class="set-heading-top">
+              <div class="set-title">
+                ${escapeHTML(set.name)}
+              </div>
+
+              <div class="set-price">
+                세트 가격 ${formatLoveitPrice(set.set_price)}
+              </div>
+            </div>
+
+            <div class="status">
+              ${set.sale_mode === 'set_only' ? '세트 전용 판매' : '개별은 문의주세요'}
+            </div>
+            ${canBuySet(set) ? `<button class="set-buy-btn" data-set-cart="${escapeHTML(set.id)}">세트 담기</button>` : ''}
+          </div>
+        </div>
+        <div class="set-products">
+          ${setProducts.map(item =>
+            renderProductCard(item)
+          ).join('')}
+        </div>
+
+      </section>
+    `);
+  });
+
+
+  // 2. 세트에 속하지 않은 개별 상품만 분류
+  const individualProducts = list.filter(p =>
+    !p.set_id || !validSetIds.has(String(p.set_id))
+  );
+
+  
+  // 3. 개별 상품을 먼저, 세트 상품을 나중에 표시
+  let html = '';
+
+  if (individualProducts.length) {
+    html += `
+      <div style="
+        grid-column:1/-1;
+        font-size:27px;
+        font-weight:bold;
+        color:#789bb5;
+        padding:5px 2px 0;
+        margin-bottom:3px;">
+        🧸 개별 상품
+      </div>
+    `;
+
+    html += `
+      <div class="individual-products">
+        ${individualProducts.map(p =>
+          renderProductCard(p)
+        ).join('')}
+      </div>
+    `;
+  }
+
+  if (setBlocks.length) {
+    html += `
+      <div style="
+        grid-column:1/-1;
+        font-size:27px;
+        font-weight:bold;
+        color:#789bb5;
+        padding:18px 2px 0;
+        margin-bottom:3px;
+        border-top:1px solid #e8e5dc;">
+        🎀 세트 상품
+      </div>
+    `;
+
+    html += setBlocks.join('');
+  }
+
+  grid.innerHTML = html;
+  grid.querySelectorAll('[data-set-cart]').forEach(btn=>btn.addEventListener('click',()=>addSet(btn.dataset.setCart)));
+
+  // 찜하기 버튼
+  grid.querySelectorAll('[data-fav]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      toggleFav(btn.dataset.fav);
+    });
+  });
+
+  // 장바구니 버튼
+  grid.querySelectorAll('[data-cart]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      addCart(btn.dataset.cart);
+    });
+  });
+
+  updateCounts();
+}
+
+
+// 카테고리
+function setCategory(c, el) {
+  category = c;
+  favoritesOnly = false;
+
+  document.querySelectorAll('.categories button')
+    .forEach(b => b.classList.remove('active'));
+
+  el.classList.add('active');
+
+  render();
+}
+
+
+
+function canBuySet(s){const members=products.filter(p=>String(p.set_id)===String(s.id));return members.length>0 && members.every(p=>p.status==='판매중');}
+function toggleFav(id){id=String(id);favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];save();render();}
+function addCart(id){const p=products.find(p=>String(p.id)===id);if(!p||p.status!=='판매중'||productSets.some(s=>String(s.id)===String(p.set_id)&&s.sale_mode==='set_only'))return;if(cart.includes(id)||setCart.includes(String(p.set_id)))return alert('이미 장바구니에 담긴 상품이에요 ♡');cart.push(id);save();updateCounts();alert('장바구니에 담았어요 ♡');}
+function addSet(id){const s=productSets.find(s=>String(s.id)===id);if(!s||!canBuySet(s))return;if(setCart.includes(id))return alert('이미 담긴 세트예요 ♡');cart=cart.filter(x=>!products.some(p=>String(p.id)===x&&String(p.set_id)===id));setCart.push(id);save();updateCounts();alert('세트를 담았어요 ♡');}
+function updateCounts(){document.getElementById('favCount').textContent=favorites.length;document.getElementById('cartCount').textContent=cart.length+setCart.length;}
+function showFavorites() {
+  favoritesOnly = true;
+  category = '전체';
+  document.getElementById('searchInput').value='';
+  document.querySelectorAll('.categories button').forEach((b,i)=>b.classList.toggle('active',i===0));
+  render();
+
+  document.getElementById('products').scrollIntoView();
+}
+
+
+
+
+function showCart() {
+  const oldModal = document.getElementById('cartModal');
+  if (oldModal) oldModal.remove();
+
+  const items = products.filter(p =>
+    cart.includes(String(p.id))
+  );
+
+  items.push(...productSets.filter(s=>setCart.includes(String(s.id))).map(s=>({id:'set:'+s.id,name:s.name+' (세트)',price:s.set_price})));
+  const unknown=items.some(p=>p.price===null||p.price===undefined||p.price==='');
+  const total = items.reduce(
+    (sum, p) => sum + (Number(p.price) || 0),
+    0
+  );
+
+  document.body.insertAdjacentHTML('beforeend', `
+    <div id="cartModal" style="
+      position:fixed; inset:0; z-index:9999;
+      background:rgba(40,50,60,.4);
+      display:flex; align-items:center; justify-content:center;
+      padding:20px;">
+
+      <div style="
+        background:#fffdf8; width:100%; max-width:440px;
+        max-height:85vh; overflow-y:auto;
+        border-radius:22px; padding:24px;
+        box-sizing:border-box; color:#536574;">
+
+        
+        <div style="
+          display:flex; justify-content:space-between;
+          align-items:center; margin-bottom:22px;">
+
+          <strong style="font-size:32px;">🛍 My cart ♡</strong>
+
+          <button id="closeCart" style="
+            border:0; background:none; font-size:36px;
+            color:#789bb5; cursor:pointer;">×</button>
+        </div>
+
+        
+        <div style="
+          background:#edf4f7; border-radius:15px;
+          padding:17px 14px; margin-bottom:20px;
+          text-align:center; font-size:20px;
+          line-height:1.7; color:#617f95;">
+          장바구니를 스크린샷 찍은 후<br>
+          아래 문의하기 버튼을 눌러 사진을 보내주세요 🫶🏻
+        </div>
+
+        
+        ${items.length ? items.map(p => `
+          <div style="
+            display:flex; justify-content:space-between;
+            align-items:center; gap:12px;
+            padding:17px 0; border-bottom:1px solid #e9e5dc;">
+
+            <div style="min-width:0;">
+              <div style="
+                font-size:23px;
+                font-weight:bold;
+                overflow-wrap:anywhere;">
+                ${escapeHTML(p.name)}
+              </div>
+
+              <div style="
+                font-size:18px;
+                color:#9aa8b2;
+                margin-top:6px;">
+                ${formatLoveitPrice(p.price)}
+              </div>
+            </div>
+
+            <button data-remove-cart="${escapeHTML(p.id)}"
+              style="
+                flex-shrink:0; border:0; border-radius:14px;
+                padding:10px 14px; background:#dceaf3;
+                color:#536574; cursor:pointer;
+                font-size:18px;">
+              빼기
+            </button>
+          </div>
+        `).join('') : `
+          <p style="text-align:center;padding:30px 0;font-size:21px;">
+            장바구니가 비어 있어요 ♡
+          </p>
+        `}
+
+        
+        <div style="
+          display:flex; justify-content:space-between;
+          align-items:center; gap:10px; margin-top:24px;
+          padding:18px 0; border-top:1px solid #e9e5dc;">
+
+          <strong style="font-size:24px;">총 금액</strong>
+
+          <strong style="
+            font-size:32px; color:#789bb5;">
+            ${formatLoveitPrice(total)}${unknown?' + 문의 상품':''}
+          </strong>
+        </div>
+
+        
+        <div style="
+          display:flex; gap:10px; margin-top:14px;">
+
+          <button id="closeCartBottom" style="
+            flex:1; padding:15px 8px;
+            border:0; border-radius:16px;
+            background:#dceaf3; color:#536574;
+            font-weight:bold; cursor:pointer;
+            font-size:20px;">
+            쇼핑 계속하기
+          </button>
+
+          <button id="inquiryCart" style="
+            flex:1; padding:15px 8px;
+            border:0; border-radius:16px;
+            background:#789bb5; color:white;
+            font-weight:bold; cursor:pointer;
+            font-size:20px;">
+            💌 문의하기
+          </button>
+        </div>
+
+      </div>
+    </div>
+  `);
+
+  const modal = document.getElementById('cartModal');
+
+  function closeCart() {
+    modal.remove();
+  }
+
+  document.getElementById('closeCart')
+    .addEventListener('click', closeCart);
+
+  document.getElementById('closeCartBottom')
+    .addEventListener('click', closeCart);
+
+  document.getElementById('inquiryCart')
+    .addEventListener('click', () => {
+      window.open(
+        'https://open.kakao.com/o/sq6BBdVh',
+        '_blank',
+        'noopener,noreferrer'
+      );
+    });
+
+  modal.addEventListener('click', e => {
+    if (e.target === modal) closeCart();
+  });
+
+  modal.querySelectorAll('[data-remove-cart]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const id = String(btn.dataset.removeCart);
+
+      if(id.startsWith('set:')) setCart=setCart.filter(x=>x!==id.slice(4)); else cart=cart.filter(x=>x!==id);
+      save();
+      updateCounts();
+      render();
+      closeCart();
+      showCart();
+    });
+  });
+}
+
+
+
+// HOME
+function showAll() {
+  favoritesOnly = false;
+  category = '전체';
+
+  document.querySelectorAll('.categories button')
+    .forEach((b, i) => {
+      b.classList.toggle('active', i === 0);
+    });
+
+  document.getElementById('searchInput').value = '';
+
+  render();
+
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
+}
+
+
+// 검색
+document.getElementById('searchInput')
+  .addEventListener('keydown', e => {
+    if (e.key === 'Enter') render();
+  });
+
+
+// HTML 버튼에서 함수를 사용할 수 있도록 연결
+window.setCategory = setCategory;
+window.showFavorites = showFavorites;
+window.showCart = showCart;
+window.showAll = showAll;
+window.render = render;
+
+
+async function readJSON(name){const r=await fetch('./'+name+'.json',{cache:'no-cache'});if(!r.ok)throw new Error(name+' '+r.status);return r.json();}
+async function start(){document.getElementById('productGrid').textContent='상품을 불러오는 중이에요 ♡';try{
+const [p,s,c,n]=await Promise.all(['products','sets','categories','notice'].map(readJSON));
+products=p.filter(x=>x.status!=='숨김').sort((a,b)=>String(b.created_at).localeCompare(String(a.created_at)));productSets=s.sort((a,b)=>String(b.created_at).localeCompare(String(a.created_at)));
+const names=['전체',...c.filter(x=>x.is_active!==false).sort((a,b)=>a.sort_order-b.sort_order).map(x=>x.name),'기타','미판매'];
+const el=document.getElementById('categories');el.replaceChildren();[...new Set(names)].forEach((name,i)=>{const b=document.createElement('button');b.textContent=name;b.classList.toggle('active',i===0);b.onclick=()=>setCategory(name,b);el.append(b);});
+favorites=favorites.filter(id=>products.some(p=>String(p.id)===id));cart=cart.filter(id=>products.some(p=>String(p.id)===id&&p.status==='판매중'&&!productSets.some(s=>String(s.id)===String(p.set_id)&&s.sale_mode==='set_only')));setCart=setCart.filter(id=>productSets.some(s=>String(s.id)===id&&canBuySet(s)));save();
+const notice=document.getElementById('notice');if(n.is_visible&&n.content){notice.textContent=n.content;notice.style.display='block';}render();
+}catch(e){console.error(e);document.getElementById('productGrid').innerHTML='<div class="empty">상품 데이터를 불러오지 못했어요. 새로고침해 주세요 ♡</div>';}}
+start();
+</script>
+
+
+<script>
+window.addEventListener('pageshow', function(event) {
+  if (event.persisted) {
+    window.location.reload();
+  }
+});
+</script>
+
+</body>
+</html>
