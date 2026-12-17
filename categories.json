@@ -1,0 +1,100 @@
+[
+  {
+    "id": "0777db49-9ac6-4d55-9eea-36ffc0302752",
+    "name": "코스튬",
+    "sort_order": 8,
+    "is_active": true,
+    "created_at": "2026-12-08 05:08:56.105919+00"
+  },
+  {
+    "id": "0a40895f-100b-424c-a5b0-5813fa1c6952",
+    "name": "날개",
+    "sort_order": 6,
+    "is_active": true,
+    "created_at": "2026-12-08 05:08:56.105919+00"
+  },
+  {
+    "id": "0de33977-5dd8-4a87-9a11-fa61e4b5a704",
+    "name": "꼬리",
+    "sort_order": 14,
+    "is_active": true,
+    "created_at": "2026-12-14 02:53:07.616542+00"
+  },
+  {
+    "id": "12cf7d81-55a3-4cab-9225-d17b68197057",
+    "name": "모자",
+    "sort_order": 1,
+    "is_active": true,
+    "created_at": "2026-12-08 05:08:56.105919+00"
+  },
+  {
+    "id": "16abd4ea-f71d-482e-b28f-136594be94bf",
+    "name": "핸드헬드",
+    "sort_order": 9,
+    "is_active": true,
+    "created_at": "2026-12-08 05:08:56.105919+00"
+  },
+  {
+    "id": "4c1b757c-4451-4c59-b4dd-1022ebc7d246",
+    "name": "데코",
+    "sort_order": 13,
+    "is_active": true,
+    "created_at": "2026-12-14 02:53:07.616542+00"
+  },
+  {
+    "id": "5a0b4de2-17eb-4535-a0b2-5dd0cd1be051",
+    "name": "비지",
+    "sort_order": 10,
+    "is_active": true,
+    "created_at": "2026-12-08 05:08:56.105919+00"
+  },
+  {
+    "id": "97165c76-b70e-4223-8710-256ee91bc4b2",
+    "name": "기타",
+    "sort_order": 12,
+    "is_active": true,
+    "created_at": "2026-12-08 05:08:56.105919+00"
+  },
+  {
+    "id": "b381c344-145d-49dc-8431-f736da36718f",
+    "name": "페이스웨어",
+    "sort_order": 2,
+    "is_active": true,
+    "created_at": "2026-12-08 05:08:56.105919+00"
+  },
+  {
+    "id": "b6432566-6253-4bdb-acd0-e772dfa5f89c",
+    "name": "스카프",
+    "sort_order": 7,
+    "is_active": true,
+    "created_at": "2026-12-08 05:08:56.105919+00"
+  },
+  {
+    "id": "c055a776-f60c-4437-bfca-c09ee361648b",
+    "name": "입",
+    "sort_order": 5,
+    "is_active": true,
+    "created_at": "2026-12-08 05:08:56.105919+00"
+  },
+  {
+    "id": "c870b024-5d4b-4e19-a6d6-a72342bd6759",
+    "name": "망토",
+    "sort_order": 11,
+    "is_active": true,
+    "created_at": "2026-12-08 05:08:56.105919+00"
+  },
+  {
+    "id": "d177a3c6-4ac3-4aa1-8fa9-a74068fcf43a",
+    "name": "머리카락",
+    "sort_order": 3,
+    "is_active": true,
+    "created_at": "2026-12-08 05:08:56.105919+00"
+  },
+  {
+    "id": "e33712f3-47f0-40e4-9f13-7e71497585b2",
+    "name": "눈",
+    "sort_order": 4,
+    "is_active": true,
+    "created_at": "2026-12-08 05:08:56.105919+00"
+  }
+]

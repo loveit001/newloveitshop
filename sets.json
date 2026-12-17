@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "02da1cd5-f101-435b-a200-5ab990278f4b",
+    "name": "크라잉 망망이",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:13.624476+00"
+  },
+  {
+    "id": "03797973-718f-4350-a3b7-926dfad6bbd0",
+    "name": "크리스마스 캔디",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:51.016994+00"
+  },
+  {
+    "id": "038048a6-5fdf-4a1e-821a-db374142bfad",
+    "name": "새장 속의 나비 꿈",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:44.945595+00"
+  },
+  {
+    "id": "057de242-1619-4d4a-80c6-cdf98930a66c",
+    "name": "작은 회색 나방",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:23.464334+00"
+  },
+  {
+    "id": "05edc4d3-5731-492c-a645-63c153cb53f8",
+    "name": "만화 속 소년과 소녀",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:16:18.189102+00"
+  },
+  {
+    "id": "072f6c28-e9ca-4150-86e2-8bdbde721119",
+    "name": "일렉 쥐",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:47.176087+00"
+  },
+  {
+    "id": "0a22deda-0837-4ca6-ad35-453d4b9c8169",
+    "name": "가시의 서약",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:32.273482+00"
+  },
+  {
+    "id": "0b04d528-900f-4f94-a6ea-005a5eac27f1",
+    "name": "점점 잠옷",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:52.93075+00"
+  },
+  {
+    "id": "0b207642-651e-479b-8e78-b5d179ec58b9",
+    "name": "별이 뽀뽀",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:34.958872+00"
+  },
+  {
+    "id": "0c87079e-a5a6-4bec-a061-22f7ffbfff32",
+    "name": "밀키 베어 백",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-16 05:04:55.995238+00"
+  },
+  {
+    "id": "0ce1124b-ac03-4569-a6a6-46b23a5f1623",
+    "name": "데려갈 오리",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:11.192321+00"
+  },
+  {
+    "id": "1098a73f-11fe-4e79-9bba-3e51d0a9ec0a",
+    "name": "물빛 마법 F",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:03.705102+00"
+  },
+  {
+    "id": "11015db1-c7b0-480d-be76-d5d068405744",
+    "name": "크리스마스 지팡이",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:44.227552+00"
+  },
+  {
+    "id": "120cad5e-311c-4b82-97e4-92e1bd191120",
+    "name": "고양이 꼬옥 안기",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:17.159402+00"
+  },
+  {
+    "id": "14c2c2c4-a896-46fa-b7e2-de2de87e30d6",
+    "name": "곰 셰이크 컵",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:58.010991+00"
+  },
+  {
+    "id": "1623541e-cdbf-4aea-a35c-c087885f745f",
+    "name": "케이크 양이",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:37.039026+00"
+  },
+  {
+    "id": "16675b90-f54c-447d-bf57-2906b14434ab",
+    "name": "황야의 약속",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:02.032925+00"
+  },
+  {
+    "id": "17c9af0e-11fe-4fe0-811f-9dc0e4756489",
+    "name": "신들의 정원 - 황혼 베일 R",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:17.720938+00"
+  },
+  {
+    "id": "1a1555ed-d5ac-4545-b164-2ed43b8705ff",
+    "name": "레트로의 패션",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:14.644565+00"
+  },
+  {
+    "id": "1bb2f2be-7285-48a3-b728-0ecb1d51c98f",
+    "name": "베리 초코 물방울",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:51.819089+00"
+  },
+  {
+    "id": "1d1f6fd0-cca8-4551-bc58-1d226ed09154",
+    "name": "통통 사과",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:40.630478+00"
+  },
+  {
+    "id": "1d622db8-5d6b-4191-8fca-df347bb22bba",
+    "name": "물방울무늬냥",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:29.949843+00"
+  },
+  {
+    "id": "1d94effe-695c-48ed-b46c-99386364397e",
+    "name": "꽃 핀 단풍",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:09.54048+00"
+  },
+  {
+    "id": "1db29f5a-7760-4dd9-9aab-17d115d3c576",
+    "name": "해바라기의 약속",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:12.328865+00"
+  },
+  {
+    "id": "1df019d2-d486-4d78-a628-0d24e5c62ba7",
+    "name": "냥냥이 번쩍",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:35.327521+00"
+  },
+  {
+    "id": "1f7b8068-8c5f-43fc-81da-2497ad30177c",
+    "name": "시간 여행",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:52.188308+00"
+  },
+  {
+    "id": "209ab838-bca0-45c2-b28c-795181667c1c",
+    "name": "가을 여우",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:45.46176+00"
+  },
+  {
+    "id": "23bbdd98-1898-4c77-99d6-2510983d951d",
+    "name": "삐졌다",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:29.515184+00"
+  },
+  {
+    "id": "2400cea3-c848-4316-94b0-2c396e1cf314",
+    "name": "달콤한콘 판타지",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:20.011223+00"
+  },
+  {
+    "id": "24eed901-6fda-4bab-ab0a-4ae7c9b2b1e8",
+    "name": "불청객",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:31.997248+00"
+  },
+  {
+    "id": "29a721ed-6bd5-4090-a34e-efd6388ee60d",
+    "name": "반짝 별빛 렌즈",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:55.472042+00"
+  },
+  {
+    "id": "2bed7813-2c57-4e98-9b1d-bfc81ee42261",
+    "name": "엑소틱 펑크",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:53.851663+00"
+  },
+  {
+    "id": "2ddb86e7-da10-4e44-b84f-9f000377002b",
+    "name": "가을빛 동화",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:14.66366+00"
+  },
+  {
+    "id": "30b12a78-308a-41c2-870a-604ea12d53a9",
+    "name": "코지 키티",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:21:55.568023+00"
+  },
+  {
+    "id": "3806d934-5caf-435d-a499-8a3f89e4d449",
+    "name": "멋진 킬러",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:21:29.605088+00"
+  },
+  {
+    "id": "380b6be0-5c16-4580-b456-fd47d4cc09d7",
+    "name": "러브송",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:56.561934+00"
+  },
+  {
+    "id": "3841ed2a-a135-463a-adec-72fc7b0c6d3a",
+    "name": "요정 고양이 쥐",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:58.650005+00"
+  },
+  {
+    "id": "3a1d83fb-7c50-46cf-a87a-b15dff603c0f",
+    "name": "쫀득한 햄스터",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:22.515877+00"
+  },
+  {
+    "id": "3a3380cc-a15f-47fc-83e7-6859fd5e7219",
+    "name": "맑곰 홀릭",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:59.132864+00"
+  },
+  {
+    "id": "3bf915b9-4179-4ad8-b632-37e28e20460f",
+    "name": "낙서곰",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:31.371626+00"
+  },
+  {
+    "id": "3c83aa1c-c9b6-42df-b72f-7a2ebe4b1cf3",
+    "name": "하늘 서열",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:05.118146+00"
+  },
+  {
+    "id": "3de83451-55e9-4632-a9a0-b7411dd6cde9",
+    "name": "크림 코튼",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:06.88403+00"
+  },
+  {
+    "id": "3f1672d3-14da-416a-9d41-5bdc5e6acb32",
+    "name": "바다소금 청라임",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:48.443735+00"
+  },
+  {
+    "id": "4031cdcd-cf6d-4240-8317-78ea7877daa7",
+    "name": "디저트 봉투",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:54.357235+00"
+  },
+  {
+    "id": "40e5e883-2107-4596-8f1c-a6be1cf2ccf1",
+    "name": "파스텔 윈터",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:33.357789+00"
+  },
+  {
+    "id": "40f8ad31-f1cc-431e-bd72-b964eb7bc42c",
+    "name": "연보라 향기의 꿈",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:53.440536+00"
+  },
+  {
+    "id": "43011730-ab86-4a1d-94da-fb5f069c044a",
+    "name": "튤립",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:16.245082+00"
+  },
+  {
+    "id": "43610917-1f2b-4a50-b26d-e411884db6f9",
+    "name": "미스티 민트",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:48.014179+00"
+  },
+  {
+    "id": "4642299d-b61b-407e-b55f-38d0870720a1",
+    "name": "베이비 상어",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-14 02:33:02.470729+00"
+  },
+  {
+    "id": "46f2ac71-6df5-44f5-ba4d-7bc6f6f4aa50",
+    "name": "회전 목마",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:22.380849+00"
+  },
+  {
+    "id": "4769b487-dda2-4cd1-b952-21be3451f647",
+    "name": "로드 럼블",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:21:42.975104+00"
+  },
+  {
+    "id": "4920bc1b-f7d3-44d7-82b9-6167ea8ff743",
+    "name": "하프톤 망상",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:55.685693+00"
+  },
+  {
+    "id": "49d7af93-019d-4d74-8bb7-3a3d1dc755ec",
+    "name": "고양이 턱시도",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:32.557855+00"
+  },
+  {
+    "id": "4a97dbe2-15fc-44bc-84b6-e402d78d5e67",
+    "name": "황혼의 나비",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:41.811788+00"
+  },
+  {
+    "id": "4ab8c08b-2835-4002-a76e-2745042a3ed8",
+    "name": "핑크 야옹 발바닥",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:57.301652+00"
+  },
+  {
+    "id": "4b8c06ea-aa51-4203-9126-0cfa5d1a6370",
+    "name": "우울한 토끼",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:34.013397+00"
+  },
+  {
+    "id": "4becda9b-0c48-484f-85bd-ccc6546086d6",
+    "name": "겨울의 선율",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:09.405368+00"
+  },
+  {
+    "id": "4c9e037a-03c6-4b2d-ad7e-4b6a3c3a8fa6",
+    "name": "야식은 라면이지",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:33.097334+00"
+  },
+  {
+    "id": "4de5aba5-c80f-4d2c-ac93-7068398e07e9",
+    "name": "버블 리틀 레몬",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:54.184353+00"
+  },
+  {
+    "id": "52242257-e1f9-4bb6-a373-115a2d051edb",
+    "name": "우아한 예식",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:01.585529+00"
+  },
+  {
+    "id": "5429c1a9-1431-4c42-b4a0-31089305752f",
+    "name": "별이 빛나는 밤",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:21:55.066152+00"
+  },
+  {
+    "id": "54838f9f-579b-4061-a204-c41432f22e22",
+    "name": "씨솔트 베어",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:17.320124+00"
+  },
+  {
+    "id": "5664f02d-791f-412f-ba00-1a4fcc033ca2",
+    "name": "아늑한 꿈",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:06.685097+00"
+  },
+  {
+    "id": "56701115-da49-4094-8e18-5f30d536ad26",
+    "name": "심쿵 순간",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:38.390426+00"
+  },
+  {
+    "id": "56cb0601-c838-489d-9874-96cf8a767e76",
+    "name": "동백꽃 거울",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:22.079949+00"
+  },
+  {
+    "id": "586e2445-5f5f-454f-930e-8f6172af8039",
+    "name": "크리스마스 천사",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:43.508116+00"
+  },
+  {
+    "id": "58c2121f-8e1c-4f29-b04f-9c71d49106e4",
+    "name": "해피 어린이날",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:10.346335+00"
+  },
+  {
+    "id": "5917d14b-6e4b-4183-80c2-3b939915e923",
+    "name": "도화청란",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:23.987177+00"
+  },
+  {
+    "id": "5ad341ba-507d-4e02-8797-aa64e484a20b",
+    "name": "선샤인 어장",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:36.197511+00"
+  },
+  {
+    "id": "5b48d0df-6f5c-47de-89ff-c91b18ab0475",
+    "name": "신들의 정원 - 달빛 이슬 UR",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:22:10.778726+00"
+  },
+  {
+    "id": "5bcbf48e-5467-44c1-b500-eb41fc821741",
+    "name": "설탕 뛰기",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:47.120246+00"
+  },
+  {
+    "id": "5be2eb1e-68f5-42a7-aef0-43b6fa3f2cb4",
+    "name": "봉숭아 비트",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:23.223825+00"
+  },
+  {
+    "id": "5c0ed0ed-042a-44f9-b3cb-4ac719ef5149",
+    "name": "오뎅냥",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:52.34025+00"
+  },
+  {
+    "id": "5ccc0ee9-bc2e-4818-b6ae-a8b5de2ea648",
+    "name": "도트 딸기",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:46.329686+00"
+  },
+  {
+    "id": "5cdd37d7-658f-4f2f-b7eb-22dee21c26a0",
+    "name": "페지 복숭아",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:02.789335+00"
+  },
+  {
+    "id": "5ded2b1d-7327-4203-93f2-d0c0d5410151",
+    "name": "토마토 팀",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:27.721475+00"
+  },
+  {
+    "id": "5e8fadf9-3deb-4c28-984b-5369f9aa36df",
+    "name": "바람이 일렁일 때",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:21:53.922069+00"
+  },
+  {
+    "id": "5f44ca72-18db-4946-8be5-d9bf36d1cbd6",
+    "name": "크림 민초",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:47.584792+00"
+  },
+  {
+    "id": "60e71050-a9ec-4361-828a-bd6aecf72f1d",
+    "name": "솜가탕 여우",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:59.412073+00"
+  },
+  {
+    "id": "623289e0-7092-425d-9f1c-74cf1d995dfc",
+    "name": "코지 램",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:36.025314+00"
+  },
+  {
+    "id": "62e1f626-5b24-484d-9b6b-c790d91aed68",
+    "name": "야옹 야옹 무스",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:53.484304+00"
+  },
+  {
+    "id": "63bbbf7a-83fc-4512-b09e-eb99b90d4b2e",
+    "name": "야행 순찰자",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:37.517164+00"
+  },
+  {
+    "id": "64934dbf-0230-41ac-b948-743fb6d06900",
+    "name": "테디의 이야기들",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-16 05:04:55.12617+00"
+  },
+  {
+    "id": "655417b3-93dd-4c86-a109-7dfc7d5a6d4d",
+    "name": "더 이상 귀엽지 않아",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:50.796283+00"
+  },
+  {
+    "id": "65a22489-641f-4e00-b1a1-40f2810b0708",
+    "name": "꽃 더미가 뭉쳐있다",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:59.127254+00"
+  },
+  {
+    "id": "66b81602-cdb2-451b-af15-12636b63201a",
+    "name": "알록달록 탕위안",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:48.26414+00"
+  },
+  {
+    "id": "66bcf896-ac07-45ba-8701-bde6ea3c6713",
+    "name": "굿나잇, 베어",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:47.898797+00"
+  },
+  {
+    "id": "68a286d0-8658-414e-a553-f9bdb16d7a65",
+    "name": "달콤한 꿈구름",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:10.821499+00"
+  },
+  {
+    "id": "68d763ba-ee68-402a-b336-621986d47d8f",
+    "name": "메이플 시럽 스크랩북",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:50.419557+00"
+  },
+  {
+    "id": "68ea5125-85e7-48d9-88a2-785855f42787",
+    "name": "웜톤 레스토랑",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:57.489695+00"
+  },
+  {
+    "id": "6a150dc3-4808-46ac-9020-fa6461fbf972",
+    "name": "불꽃놀이의 밤",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:02.547861+00"
+  },
+  {
+    "id": "6a420ace-90ff-4663-972e-8ee215d60b37",
+    "name": "방울 푸른나비",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:10.75664+00"
+  },
+  {
+    "id": "6ccfa412-49db-4ce4-b4e0-002542944168",
+    "name": "클라우드랜드 - 피치 벨벳 R",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:31.669347+00"
+  },
+  {
+    "id": "6f093910-921c-4d1d-9730-fc88106bbf54",
+    "name": "자정의 그림자 - 빛좇 R",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:58.291508+00"
+  },
+  {
+    "id": "6f1287c3-fed3-4f72-953b-68e1f80cfa7d",
+    "name": "스위트 쿨 사운드",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:54.645519+00"
+  },
+  {
+    "id": "6ff95e57-caee-48b6-bd44-abdeafbc19a3",
+    "name": "복숭아 우롱",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:24.849105+00"
+  },
+  {
+    "id": "7029eaac-2705-4a60-927f-871c5d8aa4f2",
+    "name": "고양이 스웨터",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:35.398409+00"
+  },
+  {
+    "id": "724d48f8-8cc5-4638-87ce-8250dd549825",
+    "name": "네온 메시지",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-16 05:04:51.865082+00"
+  },
+  {
+    "id": "72efae86-f01b-46ff-807f-f9c0a1107a5f",
+    "name": "저녁노을 별사탕",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:25.06485+00"
+  },
+  {
+    "id": "730b1e3b-e63d-47ca-ac72-fccbd87a8e0e",
+    "name": "메아리의 사자",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:49.758228+00"
+  },
+  {
+    "id": "73443abb-79ba-4159-896c-9dcc4edd0202",
+    "name": "완치 일기",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:30.147032+00"
+  },
+  {
+    "id": "7449f3e0-91e5-430d-9c38-48dda1d74b39",
+    "name": "해바라기 휴일",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:00.154146+00"
+  },
+  {
+    "id": "7502380b-4ce5-4f11-ad86-13e5b3e54700",
+    "name": "구름 송이 토끼",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:05.942173+00"
+  },
+  {
+    "id": "79f4c756-0471-4c5a-91e1-a6e7d7b7c2b6",
+    "name": "만동의 차담",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:21:28.836861+00"
+  },
+  {
+    "id": "7a286e76-ede2-459e-80df-f384c4550fe1",
+    "name": "냥냥이 펑크",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:47.304001+00"
+  },
+  {
+    "id": "7b19967e-76e9-4e5d-b0a2-a750584f16d4",
+    "name": "차가운 밤의 별 나비",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:40.618727+00"
+  },
+  {
+    "id": "7b466ba6-d5d3-4935-b825-03f47f491261",
+    "name": "멜티 스위티",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-14 02:32:54.464284+00"
+  },
+  {
+    "id": "7b5b0aa2-fed0-47c2-a6f9-d1c4fdd36909",
+    "name": "포근한 독백",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:04.328443+00"
+  },
+  {
+    "id": "7bcab502-02cc-49e8-a869-c9135c661954",
+    "name": "살랑살랑 샴",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:46.4782+00"
+  },
+  {
+    "id": "7d04b7cf-703e-4b92-8929-ae9bc87ea38b",
+    "name": "다채로운 콜라주",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:56.255172+00"
+  },
+  {
+    "id": "80baee21-4bda-4433-b6a4-f7a861d0072c",
+    "name": "민트 별비",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:55.29416+00"
+  },
+  {
+    "id": "80d3180e-30f2-4187-95ac-6a4293d36b70",
+    "name": "키티 오므라이스",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:23.100766+00"
+  },
+  {
+    "id": "8264b357-a7f2-4d1c-975a-27f871b03373",
+    "name": "나른한 솜토끼",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:11.616392+00"
+  },
+  {
+    "id": "8296ad95-fe34-4f1b-a1e0-11d224a3df28",
+    "name": "오리 유치원",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:34.044952+00"
+  },
+  {
+    "id": "8358b5f8-9e63-4af0-ac46-1ba8242ae3f6",
+    "name": "피규어 고양이",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:53.995279+00"
+  },
+  {
+    "id": "85381952-8e63-46b7-8dc4-f09a87d2e756",
+    "name": "스위트 드림",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:21.07968+00"
+  },
+  {
+    "id": "88fe3459-c76f-4698-92d4-bc2e4bdb3029",
+    "name": "모노크롬 무드",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:46.753586+00"
+  },
+  {
+    "id": "8a38171a-39f3-48ef-8a47-7d42ba74f220",
+    "name": "몽글몽글 티파티",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:42.777326+00"
+  },
+  {
+    "id": "8a4cab27-06a7-4a52-8b98-183b3f3b4459",
+    "name": "멋진 청바지",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:04.729719+00"
+  },
+  {
+    "id": "8b09fe65-72df-4242-864c-3b4c851b896a",
+    "name": "꿈의 인도자",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:44.678341+00"
+  },
+  {
+    "id": "8bca518d-b562-44df-b4fa-bef9e61df290",
+    "name": "스플래시를 만들어라",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:45.371969+00"
+  },
+  {
+    "id": "8d1a3f5b-8891-47e3-91a8-a41ee8e07d97",
+    "name": "자정의 그림자 - 월식 R",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:27.723786+00"
+  },
+  {
+    "id": "904492aa-1c40-4254-916f-dbc4e2a34812",
+    "name": "노란 강아지",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:07.746958+00"
+  },
+  {
+    "id": "91380c19-228e-4265-9889-8a62afc7357b",
+    "name": "스타 토끼냥",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:03.595527+00"
+  },
+  {
+    "id": "919e084d-7a08-4a73-9734-de122b8a7178",
+    "name": "순백 로즈",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:45.869314+00"
+  },
+  {
+    "id": "91d475f4-e0de-492a-a0b1-2e42301a9f7e",
+    "name": "크리스마스 베어",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:26.222805+00"
+  },
+  {
+    "id": "920ace5f-0934-471f-a8bc-faf08c5003e0",
+    "name": "별빛",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:56.211648+00"
+  },
+  {
+    "id": "92247b81-2587-4cbc-910e-a1b608a1a3c2",
+    "name": "크림 후후",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:22.115731+00"
+  },
+  {
+    "id": "9297b55c-3cd1-4043-9f01-0c9a8a2983d4",
+    "name": "캔디 스위트하트",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:01.222598+00"
+  },
+  {
+    "id": "93153e8a-e10c-44c4-b670-426554b17e47",
+    "name": "별빛의 눈물",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:46.474173+00"
+  },
+  {
+    "id": "95be42e3-072d-43c6-94f8-2753d27e77cf",
+    "name": "썸머 블루",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:58.419845+00"
+  },
+  {
+    "id": "96bb4d03-df01-4139-b721-4dce49fcb51f",
+    "name": "트렌디한 돼지",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:21.406099+00"
+  },
+  {
+    "id": "9872937d-9b75-4a42-ad80-083ccbee3c44",
+    "name": "순백 속삭임",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:04.769661+00"
+  },
+  {
+    "id": "989f3264-cf93-4069-bf5a-cb90b2a17dcc",
+    "name": "우아한 햄스터",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:47.51792+00"
+  },
+  {
+    "id": "99b4be21-c624-4317-8394-e6bf554991e7",
+    "name": "사랑 만점",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:13.832979+00"
+  },
+  {
+    "id": "9c40b807-ee84-4b0f-a259-cd5496b53a39",
+    "name": "수줍은 초록이",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:09.514923+00"
+  },
+  {
+    "id": "9d0182cf-10aa-4dae-b59c-8c54b7863d05",
+    "name": "오후의 크레페",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:07.722523+00"
+  },
+  {
+    "id": "9dc0a395-cd1a-4c7c-abdb-c744f511825d",
+    "name": "블랙록 파이어",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:28.891845+00"
+  },
+  {
+    "id": "9ff0adda-b80e-4f70-a9ae-181d72924768",
+    "name": "새벽녘에",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:33.257425+00"
+  },
+  {
+    "id": "a1bfddb3-6978-468e-9352-345a2d3b2a5e",
+    "name": "가을의 평온",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:11.973442+00"
+  },
+  {
+    "id": "a2abe54b-05aa-4dc5-bc94-4a41873ae070",
+    "name": "고양이 슈퍼마켓",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:50.822941+00"
+  },
+  {
+    "id": "a3e90812-383b-44a6-bcc0-6317912b8e54",
+    "name": "레드벨벳 드림",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:57.92066+00"
+  },
+  {
+    "id": "a4044f95-6c81-4361-8de6-62523be00f8a",
+    "name": "장미 크라운",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:47.250177+00"
+  },
+  {
+    "id": "a463390f-3069-47d5-b58d-14f711eb66a6",
+    "name": "저녁 대나무",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:39.995938+00"
+  },
+  {
+    "id": "a50f22a1-5ce8-4bb2-8a7e-2578fa5541be",
+    "name": "구름 종",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:03.46545+00"
+  },
+  {
+    "id": "a60dcf4e-ca1e-43df-b8cc-13edcbccca79",
+    "name": "판다 크로스백",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:21.74708+00"
+  },
+  {
+    "id": "a7cfa473-d371-4589-82e0-d571d27234b0",
+    "name": "클라우드랜드 - 바이올렛 미스트 R",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:21:41.131691+00"
+  },
+  {
+    "id": "aa8d6c78-8f5c-47c2-8f0d-e05f64cfc12c",
+    "name": "좋은 꿈 꿔",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:53.651102+00"
+  },
+  {
+    "id": "ab2600e7-49b4-4be4-9b8d-a2c14d0c4f64",
+    "name": "라벤더 야상곡",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:05.072928+00"
+  },
+  {
+    "id": "ad276bc1-d27b-4467-8816-b72aab2db94d",
+    "name": "고양이 휴식",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:39.55684+00"
+  },
+  {
+    "id": "af13d4a1-b481-416e-8793-395e63dda04f",
+    "name": "셰이크 & 케이크",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:58.672991+00"
+  },
+  {
+    "id": "b11607dd-9371-4580-a9db-e4d1547bfff6",
+    "name": "도토리 졸졸",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:07.079475+00"
+  },
+  {
+    "id": "b16b8288-337f-4708-a089-6a9c220b5f70",
+    "name": "도트 리본",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:14.013405+00"
+  },
+  {
+    "id": "b3193f02-61e6-4b91-a45e-4a325761d427",
+    "name": "달나방",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:19.130537+00"
+  },
+  {
+    "id": "b43dd23f-7c5d-403b-bb47-7f9451315e41",
+    "name": "포슬포슬 크리스마스",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:28.107866+00"
+  },
+  {
+    "id": "b628edaa-1343-43a7-9397-1ed278623eee",
+    "name": "속삭이는 고백",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:35.521247+00"
+  },
+  {
+    "id": "b63db80f-e45b-4da9-9c24-900cf24c0d6e",
+    "name": "나른한 비밀",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-14 03:33:41.393621+00"
+  },
+  {
+    "id": "b693e149-f448-42d1-bfdb-031fc67b70e0",
+    "name": "토스트 주방",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:45.822464+00"
+  },
+  {
+    "id": "b7bf4758-ad0b-4d03-abce-6223e459c9f4",
+    "name": "오후의 데이지",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-14 03:32:23.516166+00"
+  },
+  {
+    "id": "b7d36359-6aef-46c7-afd4-0e9c9029d404",
+    "name": "외계 냥이",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:00.428584+00"
+  },
+  {
+    "id": "baea89b8-5445-49cc-83f0-e885a4f8e2b9",
+    "name": "울리 웜이",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:14.238825+00"
+  },
+  {
+    "id": "bc29bf01-921e-4a30-821f-22a1f236cded",
+    "name": "우리 돼지",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:29.155973+00"
+  },
+  {
+    "id": "be984e54-0cfc-4ad8-9817-cca3fdeafd5d",
+    "name": "해월의 짝사랑",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:03.102538+00"
+  },
+  {
+    "id": "c0212244-c0c7-41c9-b728-c3dd0b07b948",
+    "name": "다이아 틱(블루)",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:59.548885+00"
+  },
+  {
+    "id": "c0ff6bc5-cb3d-40d8-9ae0-7a4dc3456b46",
+    "name": "솔티 코코아",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:38.498435+00"
+  },
+  {
+    "id": "c2139ac6-a589-4a31-ade0-eb55523415be",
+    "name": "곰돌이 가방",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:19.641328+00"
+  },
+  {
+    "id": "c4484598-a731-4b4c-aafc-69fb2196b2f2",
+    "name": "오직 너의 청사과",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:23.139745+00"
+  },
+  {
+    "id": "c6592490-b6e5-4af8-95b5-59384b9f6579",
+    "name": "숲속 작은 버섯",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:17.507034+00"
+  },
+  {
+    "id": "c7e426e3-77f5-44bd-949a-59c07520e751",
+    "name": "자정의 그림자 - 노을 R",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:26.939713+00"
+  },
+  {
+    "id": "c84f6ab0-c2c3-42ef-aa99-594545e3a508",
+    "name": "별이 흩뿌려진",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-14 02:29:42.868207+00"
+  },
+  {
+    "id": "c99ae78b-e66a-4d55-8c7b-fb76ea45e54d",
+    "name": "솔로 멍멍이",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:15.146106+00"
+  },
+  {
+    "id": "c9f3d3ff-0677-40ab-a615-ace3f2635871",
+    "name": "구름 송이",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:59.045291+00"
+  },
+  {
+    "id": "cb85eae4-a147-4753-a525-db6a12678aef",
+    "name": "딥 블루 카페",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:45.072837+00"
+  },
+  {
+    "id": "cbda42c8-098c-4cb3-ab3a-33b9b1cdcc81",
+    "name": "감귤 성하",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:57.228392+00"
+  },
+  {
+    "id": "cc225f44-bb94-4545-833a-c2796edc739a",
+    "name": "오렌지 케이크",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:25.18859+00"
+  },
+  {
+    "id": "ccb891d3-66b3-45cf-84dc-db3aac6510bd",
+    "name": "잔물결 바다",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:03.235036+00"
+  },
+  {
+    "id": "cf39473e-bf84-4ab3-a72f-fe37a41b1704",
+    "name": "밤송편 멜로디",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:09.808409+00"
+  },
+  {
+    "id": "d14bcac4-b311-4cd3-bc09-963e5b3d0b73",
+    "name": "반짝이는 흑요석",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:21.710414+00"
+  },
+  {
+    "id": "d4a79688-83da-4532-99d0-a6b9a08e793e",
+    "name": "청하늘",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-14 02:36:32.548647+00"
+  },
+  {
+    "id": "d66a5760-3165-4a3e-8ca6-12321e6d880e",
+    "name": "시크 스타 래빗",
+    "set_price": 25000.0,
+    "sale_mode": "set_only",
+    "created_at": "2026-12-13 03:18:22.760838+00"
+  },
+  {
+    "id": "d858b28d-ce15-4819-86ed-e9b0ed9e089e",
+    "name": "극야 백홍",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:41.835026+00"
+  },
+  {
+    "id": "d9388eff-f467-49f7-b472-bdb5ad20a458",
+    "name": "작은 흑토끼",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:02.405496+00"
+  },
+  {
+    "id": "d99abccf-d804-4cd1-ba57-717c98428009",
+    "name": "시간과 모래의 새",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:44.103752+00"
+  },
+  {
+    "id": "da4e4dab-9cfc-429d-b20a-ed391c80ae4e",
+    "name": "푸딩 곰돌이",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:09.905293+00"
+  },
+  {
+    "id": "dc5e0639-4cc2-4cb9-9063-e235a2ce1205",
+    "name": "고양이 카니발",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:39.276121+00"
+  },
+  {
+    "id": "dca35018-d545-4040-9305-be52826b25d7",
+    "name": "거품 목욕",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:05.491396+00"
+  },
+  {
+    "id": "dce512ae-14cb-4186-a6cc-42e314e08b8c",
+    "name": "냥냥멍멍 대작전",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:59.583236+00"
+  },
+  {
+    "id": "df82f800-474c-4428-bd3b-d0d4df99b0a6",
+    "name": "코기 팔",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-14 03:35:53.275945+00"
+  },
+  {
+    "id": "df9fdd51-a8cd-48ff-ba3d-5bc82a939f43",
+    "name": "표범 얼음 음료",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:25.511855+00"
+  },
+  {
+    "id": "e00ebd7a-8c5c-488b-99e1-a38991c9f441",
+    "name": "초코 캔디",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:02.933516+00"
+  },
+  {
+    "id": "e36e77ba-ec4e-414a-a3b7-3757438c278d",
+    "name": "무지개 유니콘",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:08.144795+00"
+  },
+  {
+    "id": "e38f8d67-0231-4fc6-ae51-993d57b878e8",
+    "name": "사과 슬라이스",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:08.418993+00"
+  },
+  {
+    "id": "e73f6871-5e64-4dde-9ac4-20626a1ff1fb",
+    "name": "귀엽둥이 캣",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-14 03:29:54.789584+00"
+  },
+  {
+    "id": "eadb1c86-a28d-425f-9b8f-0eadcfc555ef",
+    "name": "녹야 버니",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:28.813329+00"
+  },
+  {
+    "id": "eafab720-0dda-462b-a7bb-f3cb19e51ec8",
+    "name": "스노우 더 버니",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-16 05:04:49.955092+00"
+  },
+  {
+    "id": "eb0dc739-94e9-4133-b437-7c4de9d0c7f4",
+    "name": "곰돌이 쿠키",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:07.326304+00"
+  },
+  {
+    "id": "ebbbd4d3-a9a2-4a8d-8e2b-368a9ee8c0b8",
+    "name": "통신 유지",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:01.104444+00"
+  },
+  {
+    "id": "ebffe2fe-62c7-43aa-96bf-94b8f37916ec",
+    "name": "아기 소",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:43.710237+00"
+  },
+  {
+    "id": "ec4ce423-de49-4123-9d1a-1585b4fac6bd",
+    "name": "달 거울",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:00.920538+00"
+  },
+  {
+    "id": "ed8d3692-c8e6-4c84-8147-8dc0a038d418",
+    "name": "거리비",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:16.673671+00"
+  },
+  {
+    "id": "f11c5e9c-6272-47e8-9a1a-a7b4ed9d35af",
+    "name": "바닷바람 작은 문어",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:57.603578+00"
+  },
+  {
+    "id": "f1e0e5bd-5646-4129-8933-7d85cc80143c",
+    "name": "안아줘 북극곰",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:41.380927+00"
+  },
+  {
+    "id": "f3465027-df3e-46bc-8f75-688910e5c626",
+    "name": "전자 물고기뼈집",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:59.689364+00"
+  },
+  {
+    "id": "f3d3eea1-9331-4b3c-936d-b8e9df0c82f1",
+    "name": "클라우드랜드 - 오렌지 슈거 UR",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:21:32.970541+00"
+  },
+  {
+    "id": "f3f94ff6-7fa2-4831-a3f8-bdef52619b67",
+    "name": "퍼피즈 홈파티",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:25.770943+00"
+  },
+  {
+    "id": "f438a7c3-8261-4fef-b302-8caf7893eefe",
+    "name": "치즈가 힘이다",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:53.134657+00"
+  },
+  {
+    "id": "f4aeb373-09ac-4a8a-a1c1-95bca13eaa25",
+    "name": "활력 캠퍼스",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:34.036319+00"
+  },
+  {
+    "id": "f606ce72-0a61-4974-82f6-35b9674c859f",
+    "name": "계란후라이 토스트",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:15:45.769166+00"
+  },
+  {
+    "id": "f610f29d-cc77-4530-8c4e-1fa39bff15e8",
+    "name": "시공간 분열",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:19.496121+00"
+  },
+  {
+    "id": "f6af63b7-97d0-480f-8361-8b62592f722f",
+    "name": "카라멜 스티커",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:43.325853+00"
+  },
+  {
+    "id": "f77f407e-0b85-4234-8469-dedc3e422472",
+    "name": "유령 키라",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:13:16.610804+00"
+  },
+  {
+    "id": "fa22ee3c-19cc-4211-928f-9075490b5bd4",
+    "name": "속박의 나비",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:16.033733+00"
+  },
+  {
+    "id": "fae8a651-c07a-429e-a3fe-895f9cfbcc6c",
+    "name": "말차 코코아",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:12:46.689439+00"
+  },
+  {
+    "id": "fbbdbcf9-4492-4d79-9f38-83bb510b1132",
+    "name": "소시지 핫도그",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-14 02:34:50.901607+00"
+  },
+  {
+    "id": "fdb896a7-3260-4304-bd38-6b95a387bb72",
+    "name": "연우화림",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:15.32084+00"
+  },
+  {
+    "id": "ffbb0e0c-3992-4d1d-b898-30a64f6b1b8a",
+    "name": "겐키 오타쿠",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-13 14:14:20.380266+00"
+  }
+]
