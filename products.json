@@ -11217,5 +11217,29 @@
     "created_at": "2026-12-13 14:15:14.820121+00",
     "updated_at": "2026-12-13 14:15:14.820121+00",
     "set_id": null
+  },
+  {
+    "id": "59c37bc2-170d-43c8-b0b8-24da66b15802",
+    "name": "스크린샷 2026-12-19 오전 12.07.18",
+    "price": 2000,
+    "category": "기타",
+    "status": "판매중",
+    "set_id": "fad64866-d702-47ff-9d0f-46050da2bddf",
+    "image_url": "images/d68742ac-bfc8-458b-b023-8f8c85c6d743.png",
+    "description": "",
+    "created_at": "2026-12-18T15:21:48.041Z",
+    "updated_at": "2026-12-18T15:21:48.041Z"
+  },
+  {
+    "id": "635e4669-7d4a-498f-af50-c065b5de0bfa",
+    "name": "스크린샷 2026-12-19 오전 12.07.27",
+    "price": 2000,
+    "category": "기타",
+    "status": "판매중",
+    "set_id": "fad64866-d702-47ff-9d0f-46050da2bddf",
+    "image_url": "images/98f54975-b324-4b85-bdd2-bf4c8d87a6a0.png",
+    "description": "",
+    "created_at": "2026-12-18T15:21:48.041Z",
+    "updated_at": "2026-12-18T15:21:48.041Z"
   }
 ]

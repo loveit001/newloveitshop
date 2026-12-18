@@ -1255,7 +1255,7 @@
   {
     "id": "d66a5760-3165-4a3e-8ca6-12321e6d880e",
     "name": "시크 스타 래빗",
-    "set_price": 25000.0,
+    "set_price": 25000,
     "sale_mode": "set_only",
     "created_at": "2026-12-13 03:18:22.760838+00"
   },
@@ -1510,5 +1510,12 @@
     "set_price": null,
     "sale_mode": "individual_and_set",
     "created_at": "2026-12-13 14:14:20.380266+00"
+  },
+  {
+    "id": "fad64866-d702-47ff-9d0f-46050da2bddf",
+    "name": "크리스마스 순록",
+    "set_price": 3000,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-18T15:21:48.040Z"
   }
 ]
