@@ -1214,12 +1214,6 @@ input:focus-visible {
  <div class="rabbit">🤍</div>
 </section>
 <div class="chapter-nav"><a href="?chapter=items" data-ch="items">아이템 ♡</a><a href="?chapter=touch" data-ch="touch">만지작 ♡</a><a href="?chapter=furniture" data-ch="furniture">가구 ♡</a></div>
-<div id="touchGuide" class="notice" hidden><strong>만지작이란? ♡</strong>
-도감만 채우는 목적으로 가구를 받고 다시 돌려주는 방식
-* 만지작 특성상 멤버십 유저만 가능합니다.
-거래 불가 가구만 따로 모아서 편하게 조사할 수 있게 조사방 제공해드려요! (일부 제외)
-기재된 사진 외에도 풀소유 가구 많으니 편하게 문의주세요 :)</div>
-<div class="notice" id="notice" style="display:none;"></div>
 
   
 <main class="main" id="products">
@@ -1281,9 +1275,7 @@ input:focus-visible {
 const chapter=["touch","furniture"].includes(new URLSearchParams(location.search).get("chapter"))?new URLSearchParams(location.search).get("chapter"):"items";
 const prefix=chapter==="items"?"":chapter+"-";
 document.querySelector(`[data-ch="${chapter}"]`).classList.add("active");
-if(chapter!=="items")document.querySelector(".section-title h2").textContent=chapter==="touch"?"만지작 ♡":"가구 ♡";
-if(chapter==="touch")document.getElementById("touchGuide").hidden=false;
-let products=[], productSets=[], category='전체', favoritesOnly=false, viewMode='photo';
+if(chapter!=="items")document.querySelector(".section-title h2").textContent=chapter==="touch"?"만지작 ♡":"가구 ♡";let products=[], productSets=[], category='전체', favoritesOnly=false, viewMode='photo';
 function readList(key){try {const v=JSON.parse(localStorage.getItem(key)||'[]');return Array.isArray(v)?[...new Set(v.map(String))]:[];}catch{return [];}}
 let favorites=readList(prefix+'loveitStaticFav'), cart=readList(prefix+'loveitStaticCart'), setCart=readList(prefix+'loveitStaticSetCart');
 function save(){try{localStorage.setItem(prefix+'loveitStaticFav',JSON.stringify(favorites));localStorage.setItem(prefix+'loveitStaticCart',JSON.stringify(cart));localStorage.setItem(prefix+'loveitStaticSetCart',JSON.stringify(setCart));}catch(e){console.warn(e);}}
@@ -1862,7 +1854,17 @@ async function readJSON(name){const r=await fetch('./'+prefix+name+'.json',{cach
 async function start(){document.getElementById('productGrid').textContent='상품을 불러오는 중이에요 ♡';try{
 const [p,s,c,n]=await Promise.all(['products','sets','categories','notice'].map(readJSON));
 products=p.filter(x=>x.status!=='숨김').sort((a,b)=>String(b.created_at).localeCompare(String(a.created_at)));productSets=s.sort((a,b)=>String(b.created_at).localeCompare(String(a.created_at)));
-const names=['전체',...c.filter(x=>x.is_active!==false).sort((a,b)=>a.sort_order-b.sort_order).map(x=>x.name),'기타','미판매'];
+
+const names = [
+  '전체',
+  ...c.filter(x =>
+    x.is_active !== false &&
+    (chapter === 'items' || x.name !== '기타')
+  ).sort((a,b) => a.sort_order-b.sort_order).map(x => x.name),
+  ...(chapter === 'items' ? ['기타'] : []),
+  '미판매'
+];
+
 const el=document.getElementById('categories');el.replaceChildren();[...new Set(names)].forEach((name,i)=>{const b=document.createElement('button');b.textContent=name;b.classList.toggle('active',i===0);b.onclick=()=>setCategory(name,b);el.append(b);});
 favorites=favorites.filter(id=>products.some(p=>String(p.id)===id));cart=cart.filter(id=>products.some(p=>String(p.id)===id&&p.status==='판매중'&&!productSets.some(s=>String(s.id)===String(p.set_id)&&s.sale_mode==='set_only')));setCart=setCart.filter(id=>productSets.some(s=>String(s.id)===id&&canBuySet(s)));save();
 const notice=document.getElementById('notice');if(n.is_visible&&n.content){notice.textContent=n.content;notice.style.display='block';}render();
