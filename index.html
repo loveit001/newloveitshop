@@ -1163,6 +1163,27 @@ input:focus-visible {
   }
 }
 
+
+.name-list-price {
+  flex-shrink:0;
+  color:#789bb5;
+  font-size:21px;
+  font-weight:700;
+  text-align:right;
+  white-space:nowrap;
+}
+
+@media(max-width:600px) {
+  .name-list-price {
+    font-size:17px;
+  }
+
+  .name-list-fav,
+  .name-list-cart {
+    flex-shrink:0;
+  }
+}
+
 </style>
 
 
@@ -1421,6 +1442,11 @@ function render() {
               ${escapeHTML(p.status || '판매중')}
             </div>
           </div>
+
+
+<span class="name-list-price">
+  ${isSetOnly ? '' : formatLoveitPrice(p.price)}
+</span>
 
           <button class="name-list-fav"
             data-fav="${escapeHTML(p.id)}">
