@@ -1240,7 +1240,7 @@ input:focus-visible {
 
  <div class="search">
   <input id="searchInput" placeholder="찾으시는 상품을 검색해 보세요 ♡">
-  <button onclick="render()">검색</button>
+  <button onclick="searchProducts()">검색</button>
  </div>
 
 
@@ -1918,11 +1918,30 @@ function showAll() {
 }
 
 
-// 검색
+
+ // 검색 및 검색어 기록
+function searchProducts() {
+  const keyword = document
+    .getElementById('searchInput')
+    .value.trim();
+
+  if (keyword && typeof window.gtag === 'function') {
+    window.gtag('event', 'shop_search', {
+      search_term: keyword,
+      shop_chapter: chapter
+    });
+  }
+
+  render();
+}
+
+window.searchProducts = searchProducts;
+
 document.getElementById('searchInput')
   .addEventListener('keydown', e => {
-    if (e.key === 'Enter') render();
+    if (e.key === 'Enter') searchProducts();
   });
+
 
 
 // HTML 버튼에서 함수를 사용할 수 있도록 연결
