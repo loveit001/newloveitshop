@@ -1,6 +1,16 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8JDF48MH3M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-8JDF48MH3M');
+</script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Loveit shop ♡</title>
@@ -1631,9 +1641,78 @@ function setCategory(c, el) {
 
 
 function canBuySet(s){const members=products.filter(p=>String(p.set_id)===String(s.id));return members.length>0 && members.every(p=>p.status==='판매중');}
-function toggleFav(id){id=String(id);favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];save();render();}
-function addCart(id){const p=products.find(p=>String(p.id)===id);if(!p||p.status!=='판매중'||productSets.some(s=>String(s.id)===String(p.set_id)&&s.sale_mode==='set_only'))return;if(cart.includes(id)||setCart.includes(String(p.set_id)))return alert('이미 장바구니에 담긴 상품이에요 ♡');cart.push(id);save();updateCounts();alert('장바구니에 담았어요 ♡');}
-function addSet(id){const s=productSets.find(s=>String(s.id)===id);if(!s||!canBuySet(s))return;if(setCart.includes(id))return alert('이미 담긴 세트예요 ♡');cart=cart.filter(x=>!products.some(p=>String(p.id)===x&&String(p.set_id)===id));setCart.push(id);save();updateCounts();alert('세트를 담았어요 ♡');}
+
+function trackInterest(eventName, p) {
+  if (typeof window.gtag !== 'function') return;
+
+  window.gtag('event', eventName, {
+    item_id: String(p.id),
+    item_name: String(p.name),
+    shop_chapter: chapter,
+    item_category: String(p.category || '')
+  });
+}
+
+function toggleFav(id) {
+  id = String(id);
+  const p = products.find(p => String(p.id) === id);
+
+  if (favorites.includes(id)) {
+    favorites = favorites.filter(x => x !== id);
+  } else {
+    favorites.push(id);
+    if (p) trackInterest('shop_favorite', p);
+  }
+
+  save();
+  render();
+}
+
+function addCart(id) {
+  const p = products.find(p => String(p.id) === id);
+
+  if (!p || p.status !== '판매중' ||
+    productSets.some(s =>
+      String(s.id) === String(p.set_id) &&
+      s.sale_mode === 'set_only'
+    )) return;
+
+  if (cart.includes(id) ||
+    setCart.includes(String(p.set_id))) {
+    return alert('이미 장바구니에 담긴 상품이에요 ♡');
+  }
+
+  cart.push(id);
+  trackInterest('shop_cart', p);
+  save();
+  updateCounts();
+  alert('장바구니에 담았어요 ♡');
+}
+
+function addSet(id) {
+  const s = productSets.find(s => String(s.id) === id);
+
+  if (!s || !canBuySet(s)) return;
+
+  if (setCart.includes(id)) {
+    return alert('이미 담긴 세트예요 ♡');
+  }
+
+  cart = cart.filter(x =>
+    !products.some(p =>
+      String(p.id) === x &&
+      String(p.set_id) === id
+    )
+  );
+
+  setCart.push(id);
+  trackInterest('shop_set_cart', s);
+  save();
+  updateCounts();
+  alert('세트를 담았어요 ♡');
+}
+
+
 function updateCounts(){document.getElementById('favCount').textContent=favorites.length;document.getElementById('cartCount').textContent=cart.length+setCart.length;}
 function showFavorites() {
   favoritesOnly = true;
