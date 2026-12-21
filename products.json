@@ -3224,19 +3224,6 @@
     "set_id": null
   },
   {
-    "id": "4bbe528b-15e2-4067-8ee3-a9cbf0926085",
-    "name": "냥냥이 펑크 코스튬 상자",
-    "description": "",
-    "price": null,
-    "category": "코스튬",
-    "image_url": "images/c8d2b7b8-4ba5-4e0a-89ab-3dab25df358a.png",
-    "status": "판매중",
-    "is_featured": "false",
-    "created_at": "2026-12-13 14:12:47.696992+00",
-    "updated_at": "2026-12-13 14:12:47.696992+00",
-    "set_id": "7a286e76-ede2-459e-80df-f384c4550fe1"
-  },
-  {
     "id": "4c63758d-0a4b-491f-a539-f00976850615",
     "name": "꿈의 인도자 핸드헬드 상자",
     "description": "",
@@ -4691,19 +4678,6 @@
     "created_at": "2026-12-13 14:13:36.124227+00",
     "updated_at": "2026-12-13 14:13:36.124227+00",
     "set_id": "623289e0-7092-425d-9f1c-74cf1d995dfc"
-  },
-  {
-    "id": "690f1128-3d55-4d2b-b428-ade05e828adb",
-    "name": "크리스마스 캔디 머리카락 상자",
-    "description": "",
-    "price": null,
-    "category": "머리카락",
-    "image_url": "images/30268349-b4a9-428f-846d-772ec460732d.png",
-    "status": "판매중",
-    "is_featured": "false",
-    "created_at": "2026-12-13 14:15:36.983612+00",
-    "updated_at": "2026-12-13 14:15:36.983612+00",
-    "set_id": "03797973-718f-4350-a3b7-926dfad6bbd0"
   },
   {
     "id": "69611d66-1c77-411f-a23f-21f7339d4727",
