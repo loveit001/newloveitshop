@@ -8099,19 +8099,6 @@
     "set_id": null
   },
   {
-    "id": "b1add9ba-d0b1-42c4-81aa-24ccad21b821",
-    "name": "작은 레몬 핸드헬드 상자",
-    "description": "",
-    "price": null,
-    "category": "핸드헬드",
-    "image_url": "images/5d3ab8a8-4419-417b-9bf7-c101b448a9f9.png",
-    "status": "판매중",
-    "is_featured": "false",
-    "created_at": "2026-12-13 14:15:11.107865+00",
-    "updated_at": "2026-12-13 14:15:11.107865+00",
-    "set_id": null
-  },
-  {
     "id": "b1e7a5d2-5dd9-4e10-813a-f252cc1f25ff",
     "name": "클라우드랜드 입 장식 상자",
     "description": "",
