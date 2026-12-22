@@ -1825,7 +1825,9 @@ function showCart() {
 
           <strong style="
             font-size:32px; color:#789bb5;">
-            ${formatLoveitPrice(total)}${unknown?' + 문의 상품':''}
+           
+${unknown ? (total === 0 ? '가격 문의' : formatLoveitPrice(total) + ' + 가격 문의') : formatLoveitPrice(total)}
+
           </strong>
         </div>
 
