@@ -1,1 +1,107 @@
-[]
+[
+  {
+    "id": "d177b5be-7c0b-4b06-8522-9eaceb3ab902",
+    "name": "게이머 모드",
+    "price": 1800,
+    "category": "기타",
+    "status": "판매중",
+    "set_id": null,
+    "image_url": "images/d4c3259b-5777-4ea8-b0dc-ac6f1b6021ba.png",
+    "image_urls": [
+      "images/d4c3259b-5777-4ea8-b0dc-ac6f1b6021ba.png"
+    ],
+    "description": "풀소유 · 거래가능 총 9개 (노랑등급 3개 있어요) \n거래불가 총 13개 조사방에 한 곳에 모아드려요~",
+    "created_at": "2026-12-23T11:45:26.411Z",
+    "updated_at": "2026-12-23T11:52:34.648Z"
+  },
+  {
+    "id": "748513f3-a7bd-4576-aaf4-6f57eb9510da",
+    "name": "메이플 레드",
+    "price": 1400,
+    "category": "기타",
+    "status": "판매중",
+    "set_id": null,
+    "image_url": "images/e3a2a385-7034-4654-a600-2c5f977c8eee.png",
+    "image_urls": [
+      "images/e3a2a385-7034-4654-a600-2c5f977c8eee.png"
+    ],
+    "description": "풀소유 · 거래 가능 총 7개\n거래 불가 총 15개 조사방에 모아드려요~",
+    "created_at": "2026-12-23T11:46:34.370Z",
+    "updated_at": "2026-12-23T11:52:09.116Z"
+  },
+  {
+    "id": "8b7bcaeb-5369-45c6-a311-fa2e06adac90",
+    "name": "황금의 시대",
+    "price": 1400,
+    "category": "기타",
+    "status": "판매중",
+    "set_id": null,
+    "image_url": "images/232e4deb-c877-4918-b42a-28eca4d36ec5.png",
+    "image_urls": [
+      "images/232e4deb-c877-4918-b42a-28eca4d36ec5.png"
+    ],
+    "description": "풀소유 · 거래 가능 총 7개\n거래 불가 총 15개 조사방에 모아드려요~",
+    "created_at": "2026-12-23T11:47:32.068Z",
+    "updated_at": "2026-12-23T11:51:56.603Z"
+  },
+  {
+    "id": "899acba1-cc68-40b0-960e-e13c7f12aa9b",
+    "name": "꿈꾸는 크리스마스",
+    "price": 1800,
+    "category": "기타",
+    "status": "판매중",
+    "set_id": null,
+    "image_url": "images/659bf4ba-5107-4a32-93fe-3cd99c7876eb.png",
+    "image_urls": [
+      "images/659bf4ba-5107-4a32-93fe-3cd99c7876eb.png"
+    ],
+    "description": "풀소유 · 거래 가능 총 9개\n거래 불가 총 13개 조사방에 모아드려요~",
+    "created_at": "2026-12-23T11:48:22.769Z",
+    "updated_at": "2026-12-23T11:52:20.949Z"
+  },
+  {
+    "id": "91a5d926-61b8-4657-b3f7-831553e78540",
+    "name": "따뜻한 오두막",
+    "price": 1600,
+    "category": "기타",
+    "status": "판매중",
+    "set_id": null,
+    "image_url": "images/e38ce152-f2e6-4c40-9413-db03407ed614.png",
+    "image_urls": [
+      "images/e38ce152-f2e6-4c40-9413-db03407ed614.png"
+    ],
+    "description": "풀소유 · 거래 가능 총 8개 \n거래 불가 총 15개 조사방에 모아드려요~",
+    "created_at": "2026-12-23T11:49:25.899Z",
+    "updated_at": "2026-12-23T11:52:14.621Z"
+  },
+  {
+    "id": "a6eebb7f-08f8-40f2-bb25-23012fffda3e",
+    "name": "식사의 온빛",
+    "price": 1200,
+    "category": "기타",
+    "status": "판매중",
+    "set_id": null,
+    "image_url": "images/bf8074f6-11cf-4055-97a0-1408851acc9d.png",
+    "image_urls": [
+      "images/bf8074f6-11cf-4055-97a0-1408851acc9d.png"
+    ],
+    "description": "풀소유 · 거래 가능 총 6개\n거래 불가 총 12개 조사방에 모아드려요~",
+    "created_at": "2026-12-23T11:50:06.191Z",
+    "updated_at": "2026-12-23T11:52:00.513Z"
+  },
+  {
+    "id": "5c0e8448-9a19-4f77-8c50-ece5e21799ad",
+    "name": "복이 달려온다",
+    "price": 2000,
+    "category": "기타",
+    "status": "판매중",
+    "set_id": null,
+    "image_url": "images/c326ed82-0325-4813-a7a0-a01323545fe0.png",
+    "image_urls": [
+      "images/c326ed82-0325-4813-a7a0-a01323545fe0.png"
+    ],
+    "description": "풀소유 · 거래 가능 총 7개\n거래 불가 총 15개 조사방에 모아드려요~",
+    "created_at": "2026-12-23T11:50:50.678Z",
+    "updated_at": "2026-12-23T11:51:27.729Z"
+  }
+]
