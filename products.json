@@ -11311,14 +11311,14 @@
   {
     "id": "bc2f618f-301a-497f-a31c-9e9dcf52c802",
     "name": "시간을 담은 편지 망토 F 상자",
-    "price": 2000,
+    "price": null,
     "category": "망토",
     "status": "판매중",
     "set_id": null,
     "image_url": "images/9f8970da-15da-447c-afd2-eb2a7e25fedb.png",
     "description": "",
     "created_at": "2026-12-25T14:51:23.564Z",
-    "updated_at": "2026-12-25T14:51:23.564Z"
+    "updated_at": "2026-12-25T15:34:12.823Z"
   },
   {
     "id": "72d923a6-f097-4905-809b-1af3df36fac2",
