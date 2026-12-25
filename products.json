@@ -936,19 +936,6 @@
     "set_id": "7bcab502-02cc-49e8-a869-c9135c661954"
   },
   {
-    "id": "15181009-9a01-4838-923f-16da307a6322",
-    "name": "쫀득한 햄스터 모자 상자",
-    "description": "",
-    "price": null,
-    "category": "모자",
-    "image_url": "images/212c1c55-bc96-4df4-b7ce-8b15da26890f.png",
-    "status": "판매중",
-    "is_featured": "false",
-    "created_at": "2026-12-13 14:13:22.865709+00",
-    "updated_at": "2026-12-13 14:13:22.865709+00",
-    "set_id": "3a1d83fb-7c50-46cf-a87a-b15dff603c0f"
-  },
-  {
     "id": "152cf60e-7f76-4e4e-a79a-96effa6c1859",
     "name": "디저트 봉투 머리카락 F 상자",
     "description": "",
@@ -1922,19 +1909,6 @@
     "created_at": "2026-12-13 14:14:12.964692+00",
     "updated_at": "2026-12-13 14:14:12.964692+00",
     "set_id": "dce512ae-14cb-4186-a6cc-42e314e08b8c"
-  },
-  {
-    "id": "2b7aa96d-840a-4d9e-a83b-f880a13e8910",
-    "name": "윤슬의 해 코스튬 F 상자",
-    "description": "",
-    "price": null,
-    "category": "코스튬",
-    "image_url": "images/e9b05719-c88b-4dd2-b11d-bfd931f8d7ee.png",
-    "status": "판매중",
-    "is_featured": "false",
-    "created_at": "2026-12-13 14:20:59.884773+00",
-    "updated_at": "2026-12-13 14:20:59.884773+00",
-    "set_id": null
   },
   {
     "id": "2b8991fb-7386-4a44-83d9-960004d22ef7",
