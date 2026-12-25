@@ -1510,5 +1510,82 @@
     "set_price": 3000,
     "sale_mode": "individual_and_set",
     "created_at": "2026-12-18T15:21:48.040Z"
+  },
+  {
+    "id": "c73d3640-ec70-48fd-b9ef-6a8e9b18b3f0",
+    "name": "밀빛 노랑",
+    "set_price": 2000,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-25T14:41:16.743Z"
+  },
+  {
+    "id": "216f2a35-bd6b-4780-84c6-34fac0e9df05",
+    "name": "거리 첫눈",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-25T14:44:24.720Z"
+  },
+  {
+    "id": "1c7cc133-2965-4acc-9787-9632c54cfbd4",
+    "name": "하루의 나비",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-25T14:45:18.219Z"
+  },
+  {
+    "id": "92deab28-960e-46e5-b397-7f6f4b848b9d",
+    "name": "초코벨벳",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-25T14:45:58.751Z"
+  },
+  {
+    "id": "aac1a89c-0276-481e-91be-83d773410bd4",
+    "name": "따뜻한 빨간 사과",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-25T14:50:47.559Z"
+  },
+  {
+    "id": "6ec25b77-3318-4b23-8183-aee989f387c2",
+    "name": "겨울 연가",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-25T14:54:00.094Z"
+  },
+  {
+    "id": "249504fd-d6ca-4dbc-85d8-9787924685d2",
+    "name": "체리 파이",
+    "set_price": 4000,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-25T14:56:08.427Z"
+  },
+  {
+    "id": "0634e4c7-2581-498c-8ad7-ca1fe4b6be8c",
+    "name": "사과 토끼",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-25T14:57:41.917Z"
+  },
+  {
+    "id": "23804ec3-30ef-4504-8ad5-18c32e9d8b46",
+    "name": "스윗 스타",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-25T14:58:23.960Z"
+  },
+  {
+    "id": "f91fa071-0131-42b5-8329-f0b1ee940745",
+    "name": "사과 하나",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-25T15:01:49.283Z"
+  },
+  {
+    "id": "008f7050-a85a-42fe-ba69-a2b8842bf315",
+    "name": "코코켓 말하기",
+    "set_price": null,
+    "sale_mode": "individual_and_set",
+    "created_at": "2026-12-25T15:03:56.982Z"
   }
 ]
